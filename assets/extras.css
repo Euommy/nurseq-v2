@@ -1,0 +1,12 @@
+/* NurseQ add-on styles. Safe to delete together with extras.js. */
+.hd .w{flex-wrap:wrap;gap:.4rem}
+.nv{white-space:nowrap;cursor:pointer}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:.55rem}
+.dot.g{background:#2e8b57}.dot.x{background:#c8452f}
+.ft .fl{margin:.7rem 0}.ft .fl a{margin-right:1rem;font-weight:600}
+.ft small{display:block;opacity:.8;margin-top:.3rem}
+details.card summary{cursor:pointer;font-weight:600}
+@media print{.hd,.ft,.row,.chips,#xh{display:none!important}.card{break-inside:avoid;box-shadow:none}body{background:#fff}}
+.hd .nv{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.35)}
+#acct .card{margin:.8rem 0}
+input[type=email],input[type=password]{display:block;width:100%;max-width:340px;margin:.4rem 0;padding:8px 10px;border:1.5px solid var(--bd);border-radius:10px;background:var(--cd);color:var(--tx);font:inherit}

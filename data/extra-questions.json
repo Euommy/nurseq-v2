@@ -1,0 +1,1713 @@
+[
+{
+"w": "Bonus: Fundamentals",
+"t": "Original practice question",
+"c": "",
+"q": "Before giving any medication, which action is the nurse's priority?",
+"o": [
+"Verify the client's identity using two identifiers",
+"Check the last set of vital signs",
+"Ask the client about allergies only",
+"Document the dose in advance"
+],
+"a": [
+0
+],
+"r": "Two identifiers (e.g., name and date of birth) prevent wrong-client errors. Never use the room number. Allergies and vitals matter, but identification comes first.",
+"n": "Identify before you administer: two identifiers, every time.",
+"id": 100000
+},
+{
+"w": "Bonus: Fundamentals",
+"t": "Original practice question",
+"c": "",
+"q": "Which finding indicates a stage 2 pressure injury?",
+"o": [
+"Intact skin with non-blanchable redness",
+"Partial-thickness skin loss with exposed dermis or a blister",
+"Full-thickness loss with visible fat",
+"Exposed bone or muscle"
+],
+"a": [
+1
+],
+"r": "Stage 2 is partial-thickness loss with a shallow open ulcer or blister. Non-blanchable redness is stage 1, visible fat is stage 3, and bone or muscle is stage 4.",
+"n": "Stage 2 = shallow ulcer or blister. Fat showing means stage 3; bone or muscle means stage 4.",
+"id": 100001
+},
+{
+"w": "Bonus: Fundamentals",
+"t": "Original practice question",
+"c": "",
+"q": "Using the ABCs, which client should the nurse assess first?",
+"o": [
+"Post-op client with pain 6/10",
+"Client with new onset stridor",
+"Client with BP 150/90",
+"Client who needs a dressing change"
+],
+"a": [
+1
+],
+"r": "Stridor signals a threatened airway. Airway always comes before breathing, circulation, pain or routine care.",
+"n": "Airway first. Stridor beats pain, BP and dressings.",
+"id": 100002
+},
+{
+"w": "Bonus: Pharmacology",
+"t": "Original practice question",
+"c": "",
+"q": "A client on warfarin has an INR of 6.5 with minor bleeding gums. Which antidote does the nurse anticipate?",
+"o": [
+"Protamine sulfate",
+"Vitamin K",
+"Naloxone",
+"Flumazenil"
+],
+"a": [
+1
+],
+"r": "Vitamin K (phytonadione) reverses warfarin. Protamine sulfate reverses heparin.",
+"n": "Warfarin = vitamin K. Heparin = protamine.",
+"id": 100003
+},
+{
+"w": "Bonus: Pharmacology",
+"t": "Original practice question",
+"c": "",
+"q": "The apical pulse is 54 bpm before a scheduled digoxin dose. What should the nurse do?",
+"o": [
+"Give the dose and recheck in 1 hour",
+"Hold the dose and notify the provider",
+"Give half the dose",
+"Ask the client to walk then recheck"
+],
+"a": [
+1
+],
+"r": "Hold digoxin for an adult apical pulse below 60 and report it. Bradycardia can signal toxicity (also nausea, visual halos, level above 2.0 ng/mL).",
+"n": "Hold digoxin for an adult apical pulse below 60 and call the provider.",
+"id": 100004
+},
+{
+"w": "Bonus: Pharmacology",
+"t": "Original practice question",
+"c": "",
+"q": "Which lab value is most important to monitor for a client taking furosemide?",
+"o": [
+"Sodium only",
+"Potassium",
+"Calcium",
+"Hemoglobin A1c"
+],
+"a": [
+1
+],
+"r": "Loop diuretics waste potassium and cause hypokalemia (weakness, U waves, arrhythmias). Normal K+ is 3.5–5.0 mEq/L.",
+"n": "Loop diuretic means watch the potassium.",
+"id": 100005
+},
+{
+"w": "Bonus: Medical-Surgical",
+"t": "Original practice question",
+"c": "",
+"q": "Which finding does the nurse expect in a client with diabetic ketoacidosis?",
+"o": [
+"Slow, shallow breathing",
+"Cool, clammy skin",
+"Kussmaul respirations and fruity breath",
+"Blood glucose of 60 mg/dL"
+],
+"a": [
+2
+],
+"r": "DKA causes metabolic acidosis. The lungs compensate with deep, rapid Kussmaul breathing, and ketones give a fruity odor. Glucose is high, not low.",
+"n": "In DKA, Kussmaul breathing blows off CO2 to compensate for acid.",
+"id": 100006
+},
+{
+"w": "Bonus: Medical-Surgical",
+"t": "Original practice question",
+"c": "",
+"q": "A client with COPD is on oxygen. Which flow rate is most appropriate?",
+"o": [
+"10 L/min by mask",
+"1–2 L/min by nasal cannula",
+"15 L/min non-rebreather",
+"No oxygen should ever be given"
+],
+"a": [
+1
+],
+"r": "Low-flow oxygen (1–2 L/min, titrated to SpO2 88–92%) avoids suppressing the hypoxic drive and CO2 retention.",
+"n": "COPD: low-flow oxygen, goal SpO2 88-92%.",
+"id": 100007
+},
+{
+"w": "Bonus: Medical-Surgical",
+"t": "Original practice question",
+"c": "",
+"q": "Hours after a thyroidectomy, a client reports tingling around the mouth. The nurse suspects:",
+"o": [
+"Hypercalcemia",
+"Hypocalcemia",
+"Hyperkalemia",
+"Thyroid storm"
+],
+"a": [
+1
+],
+"r": "Parathyroid glands can be injured or removed. Low calcium causes perioral tingling, Chvostek and Trousseau signs. Keep calcium gluconate available.",
+"n": "Tingling after thyroid surgery: think low calcium.",
+"id": 100008
+},
+{
+"w": "Bonus: Maternal-Newborn",
+"t": "Original practice question",
+"c": "",
+"q": "A client receiving magnesium sulfate has absent deep tendon reflexes. What is the priority action?",
+"o": [
+"Increase the infusion rate",
+"Stop the infusion and notify the provider",
+"Encourage fluids",
+"Reassess in 4 hours"
+],
+"a": [
+1
+],
+"r": "Loss of reflexes is the first sign of magnesium toxicity, followed by respiratory depression. Stop the infusion and have calcium gluconate ready.",
+"n": "Magnesium toxicity: reflexes go first, then respirations. Antidote is calcium gluconate.",
+"id": 100009
+},
+{
+"w": "Bonus: Maternal-Newborn",
+"t": "Original practice question",
+"c": "",
+"q": "The fundus of a postpartum client is boggy and the lochia is heavy. What does the nurse do first?",
+"o": [
+"Massage the fundus",
+"Place the client in Trendelenburg",
+"Offer oral fluids",
+"Apply an ice pack to the perineum"
+],
+"a": [
+0
+],
+"r": "A boggy uterus means uterine atony, the leading cause of postpartum hemorrhage. Massage the fundus until firm, then empty the bladder and notify the provider.",
+"n": "Boggy uterus: massage first, then empty the bladder.",
+"id": 100010
+},
+{
+"w": "Bonus: Maternal-Newborn",
+"t": "Original practice question",
+"c": "",
+"q": "An Rh-negative mother delivers an Rh-positive infant. Which medication is given?",
+"o": [
+"Rho(D) immune globulin within 72 hours",
+"Oxytocin IV",
+"Methylergonovine",
+"Vitamin K to the mother"
+],
+"a": [
+0
+],
+"r": "Rho(D) immune globulin prevents the mother from forming antibodies that could harm future Rh-positive pregnancies. Give within 72 hours of birth.",
+"n": "Rh-negative mom plus Rh-positive baby means RhoGAM within 72 hours.",
+"id": 100011
+},
+{
+"w": "Bonus: Pediatrics",
+"t": "Original practice question",
+"c": "",
+"q": "A toddler has drooling, a tripod position and a high fever. Which action is contraindicated?",
+"o": [
+"Keep the child calm with the parent",
+"Prepare for airway support",
+"Examine the throat with a tongue depressor",
+"Give humidified oxygen"
+],
+"a": [
+2
+],
+"r": "These signs suggest epiglottitis. Examining the throat can trigger complete airway obstruction. Keep the child calm and ready for intubation.",
+"n": "Epiglottitis: never put anything in the throat. Keep the child calm.",
+"id": 100012
+},
+{
+"w": "Bonus: Pediatrics",
+"t": "Original practice question",
+"c": "",
+"q": "A 5-week-old has projectile non-bilious vomiting and an olive-shaped abdominal mass. The nurse suspects:",
+"o": [
+"Intussusception",
+"Pyloric stenosis",
+"Hirschsprung disease",
+"Gastroenteritis"
+],
+"a": [
+1
+],
+"r": "Pyloric stenosis causes forceful vomiting after feeds, visible peristalsis and an olive-shaped mass. The child is hungry after vomiting.",
+"n": "Olive-shaped mass plus projectile non-bilious vomiting is pyloric stenosis.",
+"id": 100013
+},
+{
+"w": "Bonus: Pediatrics",
+"t": "Original practice question",
+"c": "",
+"q": "Where does the nurse check the pulse during infant CPR?",
+"o": [
+"Carotid artery",
+"Radial artery",
+"Brachial artery",
+"Femoral artery"
+],
+"a": [
+2
+],
+"r": "Infants have short, fat necks, so the brachial pulse is used. Compression ratio is 30:2 for one rescuer and 15:2 for two rescuers.",
+"n": "Infants get a brachial pulse check. Children and adults get carotid.",
+"id": 100014
+},
+{
+"w": "Bonus: Mental Health",
+"t": "Original practice question",
+"c": "",
+"q": "Which finding suggests lithium toxicity?",
+"o": [
+"Fine tremor only",
+"Coarse tremors, vomiting and diarrhea",
+"Mild thirst",
+"Weight gain of 1 lb"
+],
+"a": [
+1
+],
+"r": "Therapeutic range is 0.6–1.2 mEq/L. Coarse tremor, GI upset, confusion and ataxia signal toxicity. Keep sodium and fluid intake steady.",
+"n": "Lithium has a narrow window. Coarse tremor and diarrhea mean toxicity.",
+"id": 100015
+},
+{
+"w": "Bonus: Mental Health",
+"t": "Original practice question",
+"c": "",
+"q": "A client says, \"I'm worthless.\" Which response is most therapeutic?",
+"o": [
+"\"You're not worthless.\"",
+"\"Why do you feel that way?\"",
+"\"Tell me more about feeling worthless.\"",
+"\"Everyone feels that sometimes.\""
+],
+"a": [
+2
+],
+"r": "Open-ended, reflective statements invite the client to explore feelings. Reassurance, 'why' questions and cliches block communication.",
+"n": "Reflect, don't reassure. Open-ended beats 'why' questions.",
+"id": 100016
+},
+{
+"w": "Bonus: Mental Health",
+"t": "Original practice question",
+"c": "",
+"q": "A client on an SSRI has agitation, fever, diarrhea and muscle clonus. The nurse suspects:",
+"o": [
+"Tardive dyskinesia",
+"Serotonin syndrome",
+"Neuroleptic malignant syndrome",
+"Lithium toxicity"
+],
+"a": [
+1
+],
+"r": "Serotonin syndrome comes from excess serotonergic activity, often when drugs are combined. Stop the agent and notify the provider immediately.",
+"n": "SSRI plus another serotonergic drug: think serotonin syndrome.",
+"id": 100017
+},
+{
+"w": "Bonus: Management",
+"t": "Original practice question",
+"c": "",
+"q": "Which task may the RN delegate to unlicensed assistive personnel (UAP)?",
+"o": [
+"Teaching a new diabetic about insulin",
+"Assessing a post-op client's pain",
+"Taking vital signs of a stable client",
+"Triaging a new admission"
+],
+"a": [
+2
+],
+"r": "UAP may perform routine tasks on stable clients (vitals, hygiene, ambulation). Assessment, teaching, evaluation and triage stay with the RN.",
+"n": "UAP: stable clients and routine tasks. The RN keeps assess, teach and evaluate.",
+"id": 100018
+},
+{
+"w": "Bonus: Management",
+"t": "Original practice question",
+"c": "",
+"q": "Which client should the nurse see first?",
+"o": [
+"Client with a fever after pneumonia",
+"Client 2 hours post craniotomy with new unequal pupils",
+"Client waiting for discharge teaching",
+"Client with chronic back pain"
+],
+"a": [
+1
+],
+"r": "New unequal pupils signal rising intracranial pressure, an unstable and life-threatening change. Unstable and acute-change clients come first.",
+"n": "Unstable or acutely changing clients first, starting with airway then neuro changes.",
+"id": 100019
+},
+{
+"w": "Bonus: Management",
+"t": "Original practice question",
+"c": "",
+"q": "Which client is the best assignment for an LPN/VN?",
+"o": [
+"New admission with chest pain",
+"Stable client with a chronic wound needing dressing changes",
+"Client needing a care plan",
+"Client with unstable vital signs"
+],
+"a": [
+1
+],
+"r": "LPN/VNs care for stable clients with predictable outcomes. Initial assessments, care planning and unstable clients stay with the RN.",
+"n": "LPN/VN: stable and predictable. RN: new, unstable and care planning.",
+"id": 100020
+},
+{
+"w": "Bonus: Safety & Infection",
+"t": "Original practice question",
+"c": "",
+"q": "Which client requires airborne precautions?",
+"o": [
+"Client with C. difficile",
+"Client with suspected tuberculosis",
+"Client with MRSA wound",
+"Client with influenza"
+],
+"a": [
+1
+],
+"r": "TB, measles and varicella are airborne: negative-pressure room and N95 respirator. Flu uses droplet precautions.",
+"n": "TB, measles and varicella are airborne: N95 and a negative-pressure room.",
+"id": 100021
+},
+{
+"w": "Bonus: Safety & Infection",
+"t": "Original practice question",
+"c": "",
+"q": "Which hand hygiene is required after caring for a client with C. difficile?",
+"o": [
+"Alcohol-based sanitizer",
+"Soap and water",
+"Either method",
+"Gloves replace washing"
+],
+"a": [
+1
+],
+"r": "Alcohol does not kill C. difficile spores. Use soap and water, plus contact precautions.",
+"n": "C. diff needs soap and water. Alcohol does not kill spores.",
+"id": 100022
+},
+{
+"w": "Bonus: Safety & Infection",
+"t": "Original practice question",
+"c": "",
+"q": "Before applying restraints, what must the nurse do first?",
+"o": [
+"Obtain a family signature",
+"Try less restrictive alternatives",
+"Apply a vest restraint",
+"Notify the nursing supervisor"
+],
+"a": [
+1
+],
+"r": "Restraints are a last resort. Use the least restrictive measure first, and a provider order is needed afterward. Monitor and release regularly.",
+"n": "Restraints are a last resort. Try the least restrictive option first.",
+"id": 100023
+},
+{
+"w": "Bonus: Cardiovascular",
+"t": "Original practice question",
+"c": "",
+"q": "Which finding best indicates worsening LEFT-sided heart failure?",
+"o": [
+"Peripheral edema",
+"Jugular vein distention",
+"Crackles and dyspnea",
+"Hepatomegaly"
+],
+"a": [
+2
+],
+"r": "Left ventricular failure backs blood into the lungs, causing crackles, dyspnea, orthopnea and cough. Edema, JVD and hepatomegaly reflect right-sided failure.",
+"n": "Left = Lungs. Right = Rest of the body.",
+"id": 100024
+},
+{
+"w": "Bonus: Cardiovascular",
+"t": "Original practice question",
+"c": "",
+"q": "A client takes one sublingual nitroglycerin tablet and the chest pain persists after 5 minutes. What should the client be taught to do?",
+"o": [
+"Take a second tablet and wait 30 minutes",
+"Call 911",
+"Drink water and rest",
+"Take an antacid"
+],
+"a": [
+1
+],
+"r": "Pain not relieved 5 minutes after the first dose may be an acute MI. Call emergency services, then take further doses as directed while waiting.",
+"n": "Unrelieved chest pain is an emergency. Never wait it out.",
+"id": 100025
+},
+{
+"w": "Bonus: Cardiovascular",
+"t": "Original practice question",
+"c": "",
+"q": "A client on a heparin infusion has an aPTT of 95 seconds (control 30). What is the nurse's best action?",
+"o": [
+"Continue the infusion",
+"Reduce or stop the infusion per protocol and notify the provider",
+"Give vitamin K",
+"Give protamine without an order"
+],
+"a": [
+1
+],
+"r": "Therapeutic aPTT is 1.5–2.5 times control (about 45–75 s). 95 s is supratherapeutic with bleeding risk. Follow the protocol, then notify the provider. Protamine is for bleeding and needs an order.",
+"n": "Heparin = aPTT. Warfarin = INR.",
+"id": 100026
+},
+{
+"w": "Bonus: Cardiovascular",
+"t": "Original practice question",
+"c": "",
+"q": "A post-op client has a swollen, warm, painful calf. Which action is contraindicated?",
+"o": [
+"Elevate the leg",
+"Notify the provider",
+"Massage the calf",
+"Keep the client on bed rest"
+],
+"a": [
+2
+],
+"r": "Massaging a suspected DVT can dislodge the clot, causing pulmonary embolism. Rest, elevate and report; anticoagulants are expected.",
+"n": "Suspected DVT: never massage, never rub.",
+"id": 100027
+},
+{
+"w": "Bonus: Respiratory",
+"t": "Original practice question",
+"c": "",
+"q": "A client with a chest tube has continuous bubbling in the water-seal chamber. What does this indicate?",
+"o": [
+"Normal lung re-expansion",
+"An air leak",
+"Fluid drainage",
+"Proper suction"
+],
+"a": [
+1
+],
+"r": "The water-seal chamber should only fluctuate (tidal) with breathing. Continuous bubbling means an air leak in the system or the lung. Check connections from the client outward.",
+"n": "Bubbling in suction chamber = normal. Bubbling in water seal = leak.",
+"id": 100028
+},
+{
+"w": "Bonus: Respiratory",
+"t": "Original practice question",
+"c": "",
+"q": "A client in an acute asthma attack has audible wheezing. Which medication does the nurse give first?",
+"o": [
+"Inhaled corticosteroid",
+"Short-acting beta agonist (albuterol)",
+"Montelukast",
+"Cromolyn"
+],
+"a": [
+1
+],
+"r": "Albuterol is the rescue drug that relaxes bronchial smooth muscle within minutes. Steroids, leukotriene antagonists and mast cell stabilizers are for long-term control.",
+"n": "Rescue = quick-acting. Controller = long-term.",
+"id": 100029
+},
+{
+"w": "Bonus: Respiratory",
+"t": "Original practice question",
+"c": "",
+"q": "ABG: pH 7.30, PaCO2 56, HCO3 24. What is the interpretation?",
+"o": [
+"Metabolic acidosis",
+"Respiratory acidosis",
+"Respiratory alkalosis",
+"Metabolic alkalosis"
+],
+"a": [
+1
+],
+"r": "Low pH means acidosis. A high PaCO2 points to a respiratory cause, and a normal HCO3 means no compensation yet. Hypoventilation is the usual cause.",
+"n": "ROME: Respiratory Opposite, Metabolic Equal.",
+"id": 100030
+},
+{
+"w": "Bonus: Respiratory",
+"t": "Original practice question",
+"c": "",
+"q": "How long should the nurse suction a tracheostomy at one time?",
+"o": [
+"No more than 10 seconds",
+"20 seconds",
+"30 seconds",
+"Until the secretions clear"
+],
+"a": [
+0
+],
+"r": "Suction causes hypoxia. Limit to 10 seconds, apply suction only on withdrawal, and hyperoxygenate before and after.",
+"n": "Hypoxia is the main risk of suctioning. Watch the clock.",
+"id": 100031
+},
+{
+"w": "Bonus: Neurological",
+"t": "Original practice question",
+"c": "",
+"q": "Which finding is a late sign of increased intracranial pressure (Cushing's triad)?",
+"o": [
+"Headache",
+"Restlessness",
+"Hypertension with widened pulse pressure and bradycardia",
+"Nausea"
+],
+"a": [
+2
+],
+"r": "Cushing's triad: rising systolic BP with widening pulse pressure, bradycardia and irregular respirations. Early signs are subtle, such as restlessness and decreased level of consciousness.",
+"n": "Changes in level of consciousness are the earliest sign of ICP.",
+"id": 100032
+},
+{
+"w": "Bonus: Neurological",
+"t": "Original practice question",
+"c": "",
+"q": "A client has sudden facial droop and slurred speech. Which question is the priority?",
+"o": [
+"What medications do you take?",
+"When did the symptoms begin or when were you last known well?",
+"Do you have a family history of stroke?",
+"What did you eat today?"
+],
+"a": [
+1
+],
+"r": "Fibrinolytic therapy depends on the time of onset (generally within 4.5 hours). The last known well time determines eligibility, with an urgent CT to rule out hemorrhage.",
+"n": "Time is brain. Always ask last known well.",
+"id": 100033
+},
+{
+"w": "Bonus: Neurological",
+"t": "Original practice question",
+"c": "",
+"q": "A client begins a tonic-clonic seizure. What does the nurse do?",
+"o": [
+"Place a tongue blade in the mouth",
+"Restrain the limbs",
+"Protect the head, loosen clothing and turn to the side when it stops",
+"Give oral fluids"
+],
+"a": [
+2
+],
+"r": "Protect from injury and maintain the airway. Never restrain or place objects in the mouth. Note the time and describe the seizure.",
+"n": "Time it, turn it, protect the head. Nothing in the mouth.",
+"id": 100034
+},
+{
+"w": "Bonus: Neurological",
+"t": "Original practice question",
+"c": "",
+"q": "A client with a T4 spinal cord injury has a severe headache, BP 200/110 and flushing above the injury. What is the first action?",
+"o": [
+"Lower the head of the bed",
+"Raise the head of the bed and check for a bladder or bowel trigger",
+"Give a sedative",
+"Apply a heating pad"
+],
+"a": [
+1
+],
+"r": "This is autonomic dysreflexia, a medical emergency in injuries at or above T6. Sit the client upright to lower BP, then remove the trigger (full bladder, fecal impaction, tight clothing).",
+"n": "Sit up, then find the trigger.",
+"id": 100035
+},
+{
+"w": "Bonus: Renal & Fluids",
+"t": "Original practice question",
+"c": "",
+"q": "Which ECG finding is associated with hyperkalemia?",
+"o": [
+"U waves",
+"Peaked T waves",
+"Flat P waves with ST elevation",
+"Prolonged PR with U waves"
+],
+"a": [
+1
+],
+"r": "High potassium produces tall peaked T waves, a widened QRS and possible arrest. Low potassium produces flat T and U waves.",
+"n": "Hyper-K = tall T. Hypo-K = U wave.",
+"id": 100036
+},
+{
+"w": "Bonus: Renal & Fluids",
+"t": "Original practice question",
+"c": "",
+"q": "Which finding does the nurse expect in SIADH?",
+"o": [
+"Hypernatremia with dilute urine",
+"Hyponatremia with concentrated urine",
+"Polyuria",
+"Dehydration"
+],
+"a": [
+1
+],
+"r": "Excess ADH causes water retention, diluting the sodium, with low urine output and concentrated urine. Treatment is fluid restriction.",
+"n": "SIADH = Soaked: too much water in, too little out.",
+"id": 100037
+},
+{
+"w": "Bonus: Renal & Fluids",
+"t": "Original practice question",
+"c": "",
+"q": "A client with stage 4 chronic kidney disease asks which snack is best. Which should be avoided?",
+"o": [
+"Apple",
+"White rice",
+"Banana",
+"Cabbage"
+],
+"a": [
+2
+],
+"r": "Failing kidneys cannot excrete potassium. Bananas, oranges, potatoes and tomatoes are high in potassium. Phosphorus and sodium are also restricted.",
+"n": "CKD diet: low K, low phosphorus, low sodium.",
+"id": 100038
+},
+{
+"w": "Bonus: Renal & Fluids",
+"t": "Original practice question",
+"c": "",
+"q": "Which is the most accurate indicator of fluid balance?",
+"o": [
+"Skin turgor",
+"Daily weight",
+"Thirst",
+"Blood pressure"
+],
+"a": [
+1
+],
+"r": "Weigh the same time, same scale, same clothing. A gain of 1 kg (2.2 lb) equals about 1 L of retained fluid.",
+"n": "1 kg = 1 liter. Daily weight beats everything else.",
+"id": 100039
+},
+{
+"w": "Bonus: Pharmacology",
+"t": "Original practice question",
+"c": "",
+"q": "A client on lisinopril has swelling of the lips and tongue. What is the priority?",
+"o": [
+"Offer a cough drop",
+"Maintain the airway and notify the provider immediately",
+"Reassure and recheck in an hour",
+"Give the next dose"
+],
+"a": [
+1
+],
+"r": "ACE inhibitors can cause angioedema, which can obstruct the airway. Stop the drug and prepare for emergency care. Dry cough is a common, less urgent effect.",
+"n": "Swelling of the face, lips or tongue is an airway problem first.",
+"id": 100040
+},
+{
+"w": "Bonus: Pharmacology",
+"t": "Original practice question",
+"c": "",
+"q": "When mixing regular and NPH insulin in one syringe, which is drawn up first?",
+"o": [
+"NPH",
+"Regular",
+"Either one",
+"Neither; give separately"
+],
+"a": [
+1
+],
+"r": "Draw clear (regular) before cloudy (NPH) to avoid contaminating the regular vial with NPH.",
+"n": "Clear before cloudy.",
+"id": 100041
+},
+{
+"w": "Bonus: Pharmacology",
+"t": "Original practice question",
+"c": "",
+"q": "A client on metformin is scheduled for a CT with iodinated contrast. What does the nurse anticipate?",
+"o": [
+"Give metformin as usual",
+"Hold metformin per protocol",
+"Double the dose",
+"Switch to insulin permanently"
+],
+"a": [
+1
+],
+"r": "Contrast can cause kidney injury, and metformin in reduced renal function raises the risk of lactic acidosis. It is held before and after the procedure per policy.",
+"n": "Contrast + metformin = hold and check kidney function.",
+"id": 100042
+},
+{
+"w": "Bonus: Maternal-Newborn",
+"t": "Original practice question",
+"c": "",
+"q": "The fetal monitor shows variable decelerations. What is the first intervention?",
+"o": [
+"Administer oxygen only",
+"Change the maternal position",
+"Increase oxytocin",
+"Prepare for discharge"
+],
+"a": [
+1
+],
+"r": "Variable decelerations indicate cord compression. Reposition the mother (left side or knee-chest), then give oxygen and stop oxytocin if needed.",
+"n": "VEAL CHOP: Variable = Cord compression, Early = Head compression, Accelerations = OK, Late = Placental insufficiency.",
+"id": 100043
+},
+{
+"w": "Bonus: Maternal-Newborn",
+"t": "Original practice question",
+"c": "",
+"q": "A client with preeclampsia reports a headache, blurred vision and epigastric pain. What does the nurse do?",
+"o": [
+"Document as expected",
+"Report immediately; these signal severe features",
+"Give acetaminophen",
+"Encourage bed rest only"
+],
+"a": [
+1
+],
+"r": "These signs suggest severe preeclampsia and impending eclampsia. Report at once, prepare magnesium sulfate and seizure precautions.",
+"n": "Headache, vision change, RUQ pain = call now.",
+"id": 100044
+},
+{
+"w": "Bonus: Pediatrics",
+"t": "Original practice question",
+"c": "",
+"q": "Which finding indicates dehydration in an infant?",
+"o": [
+"Bulging fontanelle",
+"Sunken fontanelle",
+"Moist mucous membranes",
+"Increased tears"
+],
+"a": [
+1
+],
+"r": "A sunken anterior fontanelle, dry mucous membranes, no tears and decreased wet diapers all indicate dehydration. A bulging fontanelle suggests raised ICP.",
+"n": "Sunken = dry. Bulging = pressure.",
+"id": 100045
+},
+{
+"w": "Bonus: Pediatrics",
+"t": "Original practice question",
+"c": "",
+"q": "A child with cystic fibrosis is prescribed pancreatic enzymes. When should they be given?",
+"o": [
+"Once daily in the morning",
+"With meals and snacks",
+"At bedtime",
+"Only when stools are loose"
+],
+"a": [
+1
+],
+"r": "Enzymes replace those the blocked pancreas cannot release and must be taken with food to digest fat and protein. Do not crush the capsules.",
+"n": "Enzymes go with every meal and snack.",
+"id": 100046
+},
+{
+"w": "Bonus: Mental Health",
+"t": "Original practice question",
+"c": "",
+"q": "Which medication is the first-line treatment for alcohol withdrawal?",
+"o": [
+"Haloperidol",
+"A benzodiazepine such as lorazepam",
+"Naltrexone",
+"Disulfiram"
+],
+"a": [
+1
+],
+"r": "Benzodiazepines prevent seizures and delirium tremens. Symptoms start 6–24 hours after the last drink and the CIWA scale guides dosing.",
+"n": "Benzodiazepines treat withdrawal. Naltrexone and disulfiram prevent relapse.",
+"id": 100047
+},
+{
+"w": "Bonus: Pharmacology",
+"t": "Original practice question",
+"c": "",
+"q": "Which findings suggest digoxin toxicity? Select all that apply.",
+"o": [
+"Nausea and vomiting",
+"Yellow-green visual halos",
+"Apical pulse of 52/min",
+"Increased appetite",
+"Constipation"
+],
+"a": [
+0,
+1,
+2
+],
+"r": "Digoxin toxicity causes GI upset, visual disturbances and bradycardia or other dysrhythmias. Anorexia (not increased appetite) is typical. Low potassium raises the risk.",
+"n": "Hold digoxin for an adult apical pulse below 60 and call the provider.",
+"id": 100100
+},
+{
+"w": "Bonus: Safety & Infection",
+"t": "Original practice question",
+"c": "",
+"q": "Which clients require airborne precautions? Select all that apply.",
+"o": [
+"Measles (rubeola)",
+"Pulmonary tuberculosis",
+"Varicella (chickenpox)",
+"Influenza",
+"MRSA wound infection"
+],
+"a": [
+0,
+1,
+2
+],
+"r": "Measles, TB and varicella spread as small particles: use a negative-pressure room and an N95 respirator. Influenza needs droplet and MRSA contact precautions.",
+"n": "MTV = Measles, TB, Varicella are airborne.",
+"id": 100101
+},
+{
+"w": "Bonus: Medical-Surgical",
+"t": "Original practice question",
+"c": "",
+"q": "Which findings indicate hypoglycemia? Select all that apply.",
+"o": [
+"Tremors",
+"Diaphoresis",
+"Confusion",
+"Kussmaul respirations",
+"Fruity breath odor"
+],
+"a": [
+0,
+1,
+2
+],
+"r": "Low glucose triggers adrenergic signs (tremor, sweating) and neuroglycopenic signs (confusion). Kussmaul breathing and fruity breath belong to DKA.",
+"n": "Cool and clammy = need sugar. Hot and dry = need insulin.",
+"id": 100102
+},
+{
+"w": "Bonus: Neurological",
+"t": "Original practice question",
+"c": "",
+"q": "Which actions are appropriate for a client having a tonic-clonic seizure? Select all that apply.",
+"o": [
+"Note the time and describe the seizure",
+"Protect the head",
+"Turn the client to the side when it stops",
+"Place a tongue blade in the mouth",
+"Restrain the limbs"
+],
+"a": [
+0,
+1,
+2
+],
+"r": "Protect from injury and keep the airway open. Never put objects in the mouth or restrain the client.",
+"n": "Time it, turn it, protect the head. Nothing in the mouth.",
+"id": 100103
+},
+{
+"w": "Bonus: Fundamentals",
+"t": "Original practice question",
+"c": "",
+"q": "Which interventions prevent pressure injuries? Select all that apply.",
+"o": [
+"Reposition at least every 2 hours",
+"Use a lift sheet rather than dragging",
+"Massage reddened bony areas",
+"Keep the head of the bed above 60 degrees",
+"Use a pressure-redistributing mattress"
+],
+"a": [
+0,
+1,
+4
+],
+"r": "Reduce pressure and shear. Do not massage red bony areas (it damages tissue), and keep the head of bed at 30 degrees or lower unless a condition requires more.",
+"n": "Lift, don't drag. Never massage bony prominences.",
+"id": 100104
+},
+{
+"w": "Bonus: Pharmacology",
+"t": "Original practice question",
+"c": "",
+"q": "The order is 500 mg PO. Available: 250 mg per 5 mL. How many mL does the nurse give?",
+"o": [
+"5 mL",
+"10 mL",
+"15 mL",
+"20 mL"
+],
+"a": [
+1
+],
+"r": "Desired over have times quantity: 500 / 250 x 5 mL = 10 mL.",
+"n": "D over H times Q. Always check the answer makes sense.",
+"id": 100105
+},
+{
+"w": "Bonus: Pharmacology",
+"t": "Original practice question",
+"c": "",
+"q": "Infuse 100 mL by pump over 30 minutes. What rate in mL/hr?",
+"o": [
+"100",
+"150",
+"200",
+"300"
+],
+"a": [
+2
+],
+"r": "100 mL in 0.5 hour is 200 mL/hr.",
+"n": "Pumps run in mL/hr: volume divided by hours.",
+"id": 100106
+},
+{
+"w": "Bonus: Pharmacology",
+"t": "Original practice question",
+"c": "",
+"q": "Infuse 1000 mL over 8 hours with tubing of 15 gtt/mL. What is the rate in gtt/min (round to a whole number)?",
+"o": [
+"21",
+"31",
+"42",
+"125"
+],
+"a": [
+1
+],
+"r": "1000 x 15 / 480 min = 31.25, so 31 gtt/min.",
+"n": "Gravity drops: (volume x drop factor) / minutes.",
+"id": 100107
+},
+{
+"w": "Bonus: Fundamentals",
+"t": "Original practice question",
+"c": "",
+"q": "Canadian lab units: which blood glucose result is hypoglycemia?",
+"o": [
+"Below 7.0 mmol/L",
+"Below 4.0 mmol/L",
+"Below 10.0 mmol/L",
+"Below 2.0 mmol/L"
+],
+"a": [
+1
+],
+"r": "Canadian guidance defines hypoglycemia as a glucose below 4.0 mmol/L (about 70 mg/dL in US units) with symptoms usually present.",
+"n": "Know both units: mmol/L in Canada, mg/dL in the US.",
+"id": 100108
+},
+{
+"w": "Bonus: Management",
+"t": "Original practice question",
+"c": "",
+"q": "Which client should the nurse assess first?",
+"o": [
+"Post-op day 1 hip replacement with pain 6/10",
+"New confusion and SpO2 of 85% on room air",
+"Awaiting discharge teaching",
+"Stable atrial fibrillation, HR 88"
+],
+"a": [
+1
+],
+"r": "New confusion with hypoxemia is an acute change threatening airway, breathing or perfusion. Treat it before pain, teaching or stable chronic conditions.",
+"n": "Acute change + low oxygen = see first.",
+"id": 100109
+},
+{
+"w": "Bonus: Pediatrics",
+"t": "Original practice question",
+"c": "",
+"q": "Which finding in a 2-month-old needs immediate attention?",
+"o": [
+"Spitting up small amounts after feeds",
+"Rectal temperature of 38.4 C",
+"Sleeping 16 hours a day",
+"Sneezing"
+],
+"a": [
+1
+],
+"r": "Fever in an infant under 3 months can signal serious bacterial infection and needs urgent evaluation. The other findings are normal.",
+"n": "Fever under 3 months is an emergency.",
+"id": 100110
+},
+{
+"w": "Bonus: Maternal-Newborn",
+"t": "Original practice question",
+"c": "",
+"q": "Which finding 2 hours after birth should the nurse report immediately?",
+"o": [
+"Moderate lochia rubra",
+"Perineal pad saturated in 15 minutes",
+"Mild afterpains",
+"Temperature 37.5 C"
+],
+"a": [
+1
+],
+"r": "A pad soaked within 15 minutes signals postpartum hemorrhage. Check the fundus and call for help.",
+"n": "Soaked pad in 15 minutes: massage the fundus, call.",
+"id": 100111
+},
+{
+"w": "Bonus: Mental Health",
+"t": "Original practice question",
+"c": "",
+"q": "Which question best assesses suicide risk?",
+"o": [
+"You aren't thinking of hurting yourself, are you?",
+"Are you thinking of killing yourself?",
+"Why would you want to do that?",
+"Do you feel a bit down?"
+],
+"a": [
+1
+],
+"r": "Ask directly and without judgment. Asking does not plant the idea; follow with plan, means and intent.",
+"n": "Ask plainly. Then assess plan, means and intent.",
+"id": 100112
+},
+{
+"w": "Bonus: Respiratory",
+"t": "Original practice question",
+"c": "",
+"q": "Which finding best indicates tension pneumothorax?",
+"o": [
+"Bilateral crackles",
+"Tracheal deviation away from the affected side with absent breath sounds and hypotension",
+"Productive cough",
+"Barrel chest"
+],
+"a": [
+1
+],
+"r": "Trapped air pushes the mediastinum away from the injured lung, impairing venous return. This is an emergency needing decompression.",
+"n": "Trachea deviates away from the problem side. Treat now.",
+"id": 100113
+},
+{
+"w": "Week 1: Gas Exchange",
+"t": "Gap-fill. Aligned to: Giddens Concept 18; Lewis Ch. 28; Jarvis Ch. 19",
+"c": "",
+"q": "Which three components make up the Pediatric Assessment Triangle (PAT)?",
+"o": [
+"Appearance, work of breathing, circulation to skin",
+"Heart rate, respiratory rate, blood pressure",
+"Airway, breathing, circulation",
+"Temperature, pulse, oxygen saturation"
+],
+"a": [
+0
+],
+"r": "The PAT is a quick look-and-listen impression from the doorway, before touching the child: appearance, work of breathing and circulation to skin.",
+"n": "PAT needs no equipment. Look and listen first, then take vitals.",
+"id": 100200
+},
+{
+"w": "Week 1: Gas Exchange",
+"t": "Gap-fill. Aligned to: Giddens Concept 18; Lewis Ch. 28; Jarvis Ch. 19",
+"c": "",
+"q": "During a PAT, which finding reflects the circulation-to-skin component?",
+"o": [
+"Nasal flaring",
+"Pale, mottled skin",
+"Limp posture with poor eye contact",
+"Grunting"
+],
+"a": [
+1
+],
+"r": "Pallor, mottling or cyanosis suggests poor skin perfusion. Nasal flaring and grunting are work of breathing; tone and eye contact are appearance.",
+"n": "Skin colour = circulation. Tone, gaze, cry = appearance.",
+"id": 100201
+},
+{
+"w": "Week 1: Gas Exchange",
+"t": "Gap-fill. Aligned to: Giddens Concept 18; Lewis Ch. 28; Jarvis Ch. 19",
+"c": "",
+"q": "A toddler has retractions and grunting and is drowsy and difficult to console. What does the PAT suggest?",
+"o": [
+"Stable child",
+"Respiratory distress only",
+"Respiratory failure",
+"Compensated shock"
+],
+"a": [
+2
+],
+"r": "Abnormal appearance plus abnormal work of breathing indicates respiratory failure and needs immediate airway support. Abnormal work of breathing alone suggests respiratory distress.",
+"n": "Abnormal appearance + abnormal breathing = failure. Act now.",
+"id": 100202
+},
+{
+"w": "Week 1: Gas Exchange",
+"t": "Gap-fill. Aligned to: Giddens Concept 18; Lewis Ch. 28; Jarvis Ch. 19",
+"c": "",
+"q": "Which is a late and ominous sign of hypoxia in an infant?",
+"o": [
+"Restlessness",
+"Tachypnea",
+"Bradycardia",
+"Nasal flaring"
+],
+"a": [
+2
+],
+"r": "Early hypoxia causes tachycardia, restlessness and tachypnea. Bradycardia means the child is tiring and may arrest.",
+"n": "In children, bradycardia with distress means imminent arrest.",
+"id": 100203
+},
+{
+"w": "Week 1: Gas Exchange",
+"t": "Gap-fill. Aligned to: Giddens Concept 18; Lewis Ch. 28; Jarvis Ch. 19",
+"c": "",
+"q": "Which findings suggest hypercapnia rather than hypoxia alone?",
+"o": [
+"Morning headache, drowsiness and flushed skin",
+"Restlessness and pale skin",
+"Cool, clammy extremities",
+"Sharp pleuritic chest pain"
+],
+"a": [
+0
+],
+"r": "Retained CO2 causes vasodilation and CNS depression: headache, drowsiness, confusion and flushing. Restlessness is an early hypoxia sign.",
+"n": "High CO2 = sleepy and flushed. Low O2 = restless.",
+"id": 100204
+},
+{
+"w": "Week 2: Fluids and Electrolytes",
+"t": "Gap-fill. Aligned to: Giddens Concept 6; Lewis Ch. 19; Porth Ch. 31",
+"c": "",
+"q": "Why is 5% albumin given to a client with hypovolemia?",
+"o": [
+"It draws fluid into the vascular space by oncotic pressure",
+"It lowers serum sodium",
+"It replaces potassium",
+"It treats dehydration of cells"
+],
+"a": [
+0
+],
+"r": "Colloids contain large molecules that raise plasma oncotic pressure and expand intravascular volume. Monitor for fluid overload.",
+"n": "Colloids hold water in the vessels. Watch for overload.",
+"id": 100205
+},
+{
+"w": "Week 2: Fluids and Electrolytes",
+"t": "Gap-fill. Aligned to: Giddens Concept 6; Lewis Ch. 19; Porth Ch. 31",
+"c": "",
+"q": "A client receives 3% sodium chloride. What is the priority monitoring?",
+"o": [
+"Serum sodium and signs of fluid overload",
+"Blood glucose every hour",
+"Urine specific gravity only",
+"Temperature"
+],
+"a": [
+0
+],
+"r": "Hypertonic saline pulls water out of cells into the vascular space. Check sodium frequently, correct slowly, and watch lungs and neurological status.",
+"n": "Hypertonic saline: pump, close monitoring, slow correction.",
+"id": 100206
+},
+{
+"w": "Week 2: Fluids and Electrolytes",
+"t": "Gap-fill. Aligned to: Giddens Concept 6; Lewis Ch. 19; Porth Ch. 31",
+"c": "",
+"q": "A client with hypomagnesemia is most likely to show which finding?",
+"o": [
+"Hyperactive deep tendon reflexes and tremors",
+"Absent reflexes",
+"Bradypnea",
+"Hypotension"
+],
+"a": [
+0
+],
+"r": "Low magnesium increases neuromuscular excitability and can cause torsades de pointes. Low K and Ca often coexist.",
+"n": "Low Mg = hyperexcitable. High Mg = depressed.",
+"id": 100207
+},
+{
+"w": "Week 2: Fluids and Electrolytes",
+"t": "Gap-fill. Aligned to: Giddens Concept 6; Lewis Ch. 19; Porth Ch. 31",
+"c": "",
+"q": "A client with kidney disease has a high phosphate level. Which related finding does the nurse expect?",
+"o": [
+"Hypocalcemia",
+"Hypercalcemia",
+"Hypokalemia",
+"Hypernatremia"
+],
+"a": [
+0
+],
+"r": "Phosphate and calcium have an inverse relationship. A high phosphate lowers calcium and can cause tetany.",
+"n": "Phosphate and calcium are a seesaw.",
+"id": 100208
+},
+{
+"w": "Week 2: Fluids and Electrolytes",
+"t": "Gap-fill. Aligned to: Giddens Concept 6; Lewis Ch. 19; Porth Ch. 31",
+"c": "",
+"q": "Which best explains edema in a client with a very low serum albumin?",
+"o": [
+"Reduced plasma oncotic pressure lets fluid leave the capillaries",
+"Increased oncotic pressure pulls fluid into tissues",
+"Decreased capillary hydrostatic pressure",
+"Increased lymphatic drainage"
+],
+"a": [
+0
+],
+"r": "Albumin holds water in the vessels. When it falls, fluid moves into the interstitial space, causing edema.",
+"n": "Albumin keeps water inside the vessel.",
+"id": 100209
+},
+{
+"w": "Week 3: Acid-Base Balance",
+"t": "Gap-fill. Aligned to: Giddens Concept 7; Lewis Ch. 19, 28",
+"c": "",
+"q": "When is a venous blood gas (VBG) a reasonable alternative to an arterial sample?",
+"o": [
+"To assess pH, CO2 and bicarbonate trends when arterial access is difficult",
+"To measure PaO2 accurately",
+"To diagnose carbon monoxide poisoning",
+"To calculate the A-a gradient"
+],
+"a": [
+0
+],
+"r": "VBG pH and bicarbonate approximate arterial values and the PCO2 runs slightly higher. VBG cannot assess oxygenation, so use pulse oximetry or an ABG.",
+"n": "VBG for acid-base. ABG for oxygenation.",
+"id": 100210
+},
+{
+"w": "Week 4: Perfusion",
+"t": "Gap-fill. Aligned to: Giddens Concept 16; Lewis Ch. 34; Tortora Ch. 20-21",
+"c": "",
+"q": "A client's heart rate is 60 bpm with a stroke volume of 70 mL. What is the cardiac output?",
+"o": [
+"4.2 L/min",
+"5.2 L/min",
+"6.0 L/min",
+"3.6 L/min"
+],
+"a": [
+0
+],
+"r": "CO = HR x SV = 60 x 70 = 4,200 mL/min, which is 4.2 L/min.",
+"n": "CO = HR x SV. Convert mL to L.",
+"id": 100211
+},
+{
+"w": "Week 4: Perfusion",
+"t": "Gap-fill. Aligned to: Giddens Concept 16; Lewis Ch. 34; Tortora Ch. 20-21",
+"c": "",
+"q": "A client stands up quickly and BP momentarily falls. Which mechanism responds first?",
+"o": [
+"Baroreceptors in the carotid sinus and aortic arch",
+"Chemoreceptors",
+"Renin-angiotensin-aldosterone system",
+"ADH release"
+],
+"a": [
+0
+],
+"r": "Baroreceptors sense low pressure within seconds and trigger sympathetic stimulation, raising heart rate and causing vasoconstriction. RAAS and ADH act over minutes to hours.",
+"n": "Baroreceptors = fast BP control. RAAS = slower.",
+"id": 100212
+},
+{
+"w": "Week 4: Perfusion",
+"t": "Gap-fill. Aligned to: Giddens Concept 16; Lewis Ch. 34; Tortora Ch. 20-21",
+"c": "",
+"q": "Chemoreceptors in the carotid and aortic bodies respond mainly to which changes?",
+"o": [
+"Low PaO2, high PaCO2 and low pH",
+"High PaO2 and high pH",
+"High blood pressure",
+"Low serum sodium"
+],
+"a": [
+0
+],
+"r": "They increase ventilation and sympathetic output to correct hypoxemia, hypercapnia and acidosis.",
+"n": "Chemoreceptors sense blood chemistry; baroreceptors sense pressure.",
+"id": 100213
+},
+{
+"w": "Week 4: Perfusion",
+"t": "Gap-fill. Aligned to: Giddens Concept 16; Lewis Ch. 34; Tortora Ch. 20-21",
+"c": "",
+"q": "Which event first activates the renin-angiotensin-aldosterone system (RAAS)?",
+"o": [
+"Decreased renal perfusion causing renin release",
+"Aldosterone release",
+"Rising blood pressure",
+"Atrial natriuretic peptide release"
+],
+"a": [
+0
+],
+"r": "Low renal perfusion triggers renin. Renin converts angiotensinogen to angiotensin I, ACE forms angiotensin II, causing vasoconstriction and aldosterone release.",
+"n": "Renin starts RAAS; aldosterone holds sodium and water.",
+"id": 100214
+},
+{
+"w": "Week 4: Perfusion",
+"t": "Gap-fill. Aligned to: Giddens Concept 16; Lewis Ch. 34; Tortora Ch. 20-21",
+"c": "",
+"q": "How do ACE inhibitors lower blood pressure?",
+"o": [
+"Block conversion of angiotensin I to angiotensin II",
+"Block aldosterone receptors only",
+"Increase renin release",
+"Increase sodium retention"
+],
+"a": [
+0
+],
+"r": "Less angiotensin II means less vasoconstriction and less aldosterone, so the client loses sodium and water. Hyperkalemia and cough can occur.",
+"n": "ACE inhibitors: -pril. Watch K+, cough, angioedema.",
+"id": 100215
+},
+{
+"w": "Weeks 6-7: Shock, Infection and Inflammation",
+"t": "Gap-fill. Aligned to: Giddens Concepts 16, 18, 22, 23; Lewis Ch. 16, 69",
+"c": "",
+"q": "Which finding fits the compensatory stage of shock?",
+"o": [
+"Tachycardia with cool skin and a near-normal blood pressure",
+"Profound hypotension and oliguria",
+"Refractory hypotension with multi-organ failure",
+"Bradycardia and warm skin"
+],
+"a": [
+0
+],
+"r": "The sympathetic nervous system and RAAS keep BP near normal through tachycardia and vasoconstriction. Hypotension appears later when compensation fails.",
+"n": "Compensation hides shock. Tachycardia comes before low BP.",
+"id": 100216
+},
+{
+"w": "Weeks 6-7: Shock, Infection and Inflammation",
+"t": "Gap-fill. Aligned to: Giddens Concepts 16, 18, 22, 23; Lewis Ch. 16, 69",
+"c": "",
+"q": "A client with anaphylaxis has no improvement 5 minutes after IM epinephrine. What does the nurse anticipate?",
+"o": [
+"A repeat IM epinephrine dose",
+"Oral diphenhydramine only",
+"Waiting 30 minutes",
+"IV corticosteroid as the only treatment"
+],
+"a": [
+0
+],
+"r": "Epinephrine IM in the anterolateral thigh is first-line and can be repeated every 5 to 15 minutes if symptoms persist. Antihistamines and steroids are adjuncts.",
+"n": "Epinephrine first, thigh, repeat if no response.",
+"id": 100217
+},
+{
+"w": "Weeks 6-7: Shock, Infection and Inflammation",
+"t": "Gap-fill. Aligned to: Giddens Concepts 16, 18, 22, 23; Lewis Ch. 16, 69",
+"c": "",
+"q": "Which finding best differentiates neurogenic shock from hypovolemic shock?",
+"o": [
+"Hypotension with bradycardia and warm, dry skin",
+"Hypotension with tachycardia and cool skin",
+"Low urine output",
+"Thirst"
+],
+"a": [
+0
+],
+"r": "Loss of sympathetic tone causes vasodilation and bradycardia. Hypovolemic shock produces tachycardia and cool, clammy skin.",
+"n": "Neurogenic = warm, dry, slow. Hypovolemic = cold, wet, fast.",
+"id": 100218
+},
+{
+"w": "Weeks 6-7: Shock, Infection and Inflammation",
+"t": "Gap-fill. Aligned to: Giddens Concepts 16, 18, 22, 23; Lewis Ch. 16, 69",
+"c": "",
+"q": "A client has hypotension, distended neck veins and muffled heart sounds. Which type of shock is this?",
+"o": [
+"Obstructive (cardiac tamponade)",
+"Hypovolemic",
+"Neurogenic",
+"Septic"
+],
+"a": [
+0
+],
+"r": "Beck's triad indicates tamponade. Fluid in the pericardium prevents ventricular filling, causing obstructive shock needing urgent pericardiocentesis.",
+"n": "Beck's triad: low BP, JVD, muffled heart sounds.",
+"id": 100219
+},
+{
+"w": "Weeks 6-7: Shock, Infection and Inflammation",
+"t": "Gap-fill. Aligned to: Giddens Concepts 16, 18, 22, 23; Lewis Ch. 16, 69",
+"c": "",
+"q": "An older adult with a urinary infection has new confusion but no fever. What does this show?",
+"o": [
+"Older adults often have a blunted febrile response and atypical signs",
+"The infection is not serious",
+"Confusion is a normal age change",
+"Antibiotics are not needed"
+],
+"a": [
+0
+],
+"r": "Altered mental status may be the only sign of infection or sepsis in older adults. Assess for infection when behaviour changes suddenly.",
+"n": "New confusion in an older adult = look for infection.",
+"id": 100220
+},
+{
+"w": "Week 9: Perfusion, Clotting and Vascular",
+"t": "Gap-fill. Aligned to: Giddens Concepts 16-18; Lewis Ch. 32, 40",
+"c": "",
+"q": "Which findings indicate acute arterial occlusion of a leg? Select all that apply.",
+"o": [
+"Severe pain",
+"Pallor",
+"Pulselessness",
+"Polyuria",
+"Poikilothermia (coolness)"
+],
+"a": [
+0,
+1,
+2,
+4
+],
+"r": "The classic 6 Ps are pain, pallor, pulselessness, paresthesia, paralysis and poikilothermia. Polyuria is not one of them. This is a limb-threatening emergency.",
+"n": "Sudden cold, pale, pulseless limb = call now.",
+"id": 100221
+},
+{
+"w": "Week 11: Gas Exchange (Pneumonia, Asthma, COPD)",
+"t": "Gap-fill. Aligned to: Giddens Concept 18; Lewis Ch. 30-31; Porth Ch. 28-29",
+"c": "",
+"q": "Which condition shifts the oxyhemoglobin dissociation curve to the right?",
+"o": [
+"Fever and acidosis",
+"Alkalosis",
+"Hypothermia",
+"Low 2,3-DPG"
+],
+"a": [
+0
+],
+"r": "A right shift lowers hemoglobin's affinity for oxygen, so tissues receive more. Causes are acidosis, fever, high PaCO2 and high 2,3-DPG.",
+"n": "Right shift = release O2 at tissues (fever, acid, CO2).",
+"id": 100222
+},
+{
+"w": "Week 11: Gas Exchange (Pneumonia, Asthma, COPD)",
+"t": "Gap-fill. Aligned to: Giddens Concept 18; Lewis Ch. 30-31; Porth Ch. 28-29",
+"c": "",
+"q": "A client has respiratory alkalosis. How does this affect oxygen delivery?",
+"o": [
+"Hemoglobin holds oxygen more tightly, so less is released",
+"Hemoglobin releases more oxygen to the tissues",
+"Oxygen delivery is unchanged",
+"Oxygen saturation always falls"
+],
+"a": [
+0
+],
+"r": "Alkalosis shifts the curve left, increasing hemoglobin affinity so oxygen is released less readily despite a normal SpO2.",
+"n": "Left shift = hemoglobin hangs on to oxygen.",
+"id": 100223
+},
+{
+"w": "Weeks 12-13: Perioperative, Pain and Elimination",
+"t": "Gap-fill. Aligned to: Giddens Concepts 15-27; Lewis Ch. 20, 22; Perry Ch. 44, 49; Lewis Ch. 48",
+"c": "",
+"q": "Granulation tissue and collagen deposition occur in which phase of wound healing?",
+"o": [
+"Proliferative",
+"Inflammatory",
+"Remodeling",
+"Hemostasis only"
+],
+"a": [
+0
+],
+"r": "The inflammatory phase cleans the wound, the proliferative phase rebuilds tissue (granulation, angiogenesis, collagen) and remodeling strengthens the scar over months.",
+"n": "Clean out, rebuild, strengthen: inflammatory, proliferative, remodeling.",
+"id": 100224
+},
+{
+"w": "Weeks 12-13: Perioperative, Pain and Elimination",
+"t": "Gap-fill. Aligned to: Giddens Concepts 15-27; Lewis Ch. 20, 22; Perry Ch. 44, 49; Lewis Ch. 48",
+"c": "",
+"q": "Postoperatively a client coughs and the wound opens with bowel visible. What is the nurse's first action?",
+"o": [
+"Cover with a sterile saline-moistened dressing and stay with the client",
+"Push the bowel back in",
+"Apply a dry gauze and leave",
+"Ask the client to walk"
+],
+"a": [
+0
+],
+"r": "Evisceration is an emergency. Keep the client in low Fowler's with knees bent, cover with moist sterile saline, do not reinsert, call the surgeon and prepare for the OR.",
+"n": "Evisceration: moist sterile dressing, don't push back, call.",
+"id": 100225
+},
+{
+"w": "Weeks 12-13: Perioperative, Pain and Elimination",
+"t": "Gap-fill. Aligned to: Giddens Concepts 15-27; Lewis Ch. 20, 22; Perry Ch. 44, 49; Lewis Ch. 48",
+"c": "",
+"q": "Which nutrient is essential for collagen synthesis and wound healing?",
+"o": [
+"Vitamin C",
+"Vitamin K",
+"Vitamin B12",
+"Calcium"
+],
+"a": [
+0
+],
+"r": "Vitamin C is needed for collagen. Protein, zinc and adequate calories also support healing. Malnutrition delays healing.",
+"n": "Vitamin C builds collagen. Protein repairs tissue.",
+"id": 100226
+},
+{
+"w": "Weeks 12-13: Perioperative, Pain and Elimination",
+"t": "Gap-fill. Aligned to: Giddens Concepts 15-27; Lewis Ch. 20, 22; Perry Ch. 44, 49; Lewis Ch. 48",
+"c": "",
+"q": "Which finding best distinguishes pyelonephritis from cystitis?",
+"o": [
+"Fever, chills and costovertebral angle (flank) pain",
+"Dysuria",
+"Urinary frequency",
+"Suprapubic discomfort"
+],
+"a": [
+0
+],
+"r": "Pyelonephritis is infection of the kidney and causes systemic signs and CVA tenderness. Cystitis causes lower urinary symptoms.",
+"n": "Flank pain + fever = kidney, not bladder.",
+"id": 100227
+},
+{
+"w": "Weeks 12-13: Perioperative, Pain and Elimination",
+"t": "Gap-fill. Aligned to: Giddens Concepts 15-27; Lewis Ch. 20, 22; Perry Ch. 44, 49; Lewis Ch. 48",
+"c": "",
+"q": "A client is discharged on oral antibiotics for pyelonephritis. Which teaching is a priority?",
+"o": [
+"Finish the entire course even if symptoms resolve",
+"Stop when the fever settles",
+"Restrict fluids",
+"Take the antibiotic only when in pain"
+],
+"a": [
+0
+],
+"r": "Stopping early risks relapse and resistance. Encourage fluids as allowed and report fever, flank pain or worsening symptoms.",
+"n": "Finish the antibiotic course.",
+"id": 100228
+},
+{
+"w": "Weeks 12-13: Perioperative, Pain and Elimination",
+"t": "Gap-fill. Aligned to: Giddens Concepts 15-27; Lewis Ch. 20, 22; Perry Ch. 44, 49; Lewis Ch. 48",
+"c": "",
+"q": "A client with pyelonephritis has T 39.2 C, HR 118, BP 88/50 and new confusion. What is the priority concern?",
+"o": [
+"Urosepsis and septic shock",
+"Poor oral intake",
+"Constipation",
+"Anxiety"
+],
+"a": [
+0
+],
+"r": "These findings show sepsis with hypoperfusion. Notify the provider or rapid response, start fluids and antibiotics per order, and monitor lactate and urine output.",
+"n": "Infection + low BP + confusion = sepsis until proven otherwise.",
+"id": 100229
+},
+{
+"w": "Weeks 12-13: Perioperative, Pain and Elimination",
+"t": "Gap-fill. Aligned to: Giddens Concepts 15-27; Lewis Ch. 20, 22; Perry Ch. 44, 49; Lewis Ch. 48",
+"c": "",
+"q": "Why is asymptomatic bacteriuria treated in pregnancy?",
+"o": [
+"It can progress to pyelonephritis and preterm labour",
+"It always causes pain",
+"It lowers fetal weight directly",
+"It is never serious"
+],
+"a": [
+0
+],
+"r": "Physiological changes increase ureteral dilation and stasis. Untreated bacteriuria raises the risk of kidney infection and preterm birth.",
+"n": "Pregnancy: treat bacteriuria even without symptoms.",
+"id": 100230
+},
+{
+"w": "Weeks 12-13: Perioperative, Pain and Elimination",
+"t": "Gap-fill. Aligned to: Giddens Concepts 15-27; Lewis Ch. 20, 22; Perry Ch. 44, 49; Lewis Ch. 48",
+"c": "",
+"q": "Which finding is most typical of a urinary tract infection in a 6-month-old?",
+"o": [
+"Fever with irritability and poor feeding",
+"Dysuria reported by the infant",
+"Flank pain on request",
+"Voiding every 4 hours"
+],
+"a": [
+0
+],
+"r": "Infants cannot report symptoms. Fever, vomiting, poor feeding and irritability are common, and a catheter or suprapubic specimen avoids contamination.",
+"n": "Infant UTI looks like fever of unknown source.",
+"id": 100231
+}
+]
