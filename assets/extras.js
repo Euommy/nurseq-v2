@@ -50,7 +50,7 @@ function account(note=""){
 }
 if(CFG.apiKey)fire().catch(()=>{});
 const w=$(".hd .w"),xp=$("#xp");
-[["Resume",()=>NQ.resume()],["My answers",()=>answered()],["Cheat sheet",()=>sheet()],["Week 13 photos",()=>{location.href="lecture-wk13.html"}],["Account",()=>account()]].forEach(([t,f])=>{const b=document.createElement("button");b.className="chip nv";b.textContent=t;b.onclick=()=>{if(NQ.D.length)f()};w.insertBefore(b,xp)});
+[["Resume",()=>NQ.resume()],["My answers",()=>answered()],["Cheat sheet",()=>sheet()],["Account",()=>account()]].forEach(([t,f])=>{const b=document.createElement("button");b.className="chip nv";b.textContent=t;b.onclick=()=>{if(NQ.D.length)f()};w.insertBefore(b,xp)});
 $("footer").insertAdjacentHTML("beforeend",`<div class="fl"><a href="./">Home</a><a href="#" id="fa">My answers</a><a href="#" id="fc">Cheat sheet</a><a href="#top" id="ft">Back to top</a></div><small>NCLEX® is a registered trademark of NCSBN. NurseQ is not affiliated with NCSBN, UWorld, HESI or SimpleNursing. Questions are original study material.</small><small>© ${new Date().getFullYear()} NurseQ</small>`);
 $("#fa").onclick=e=>{e.preventDefault();if(NQ.D.length)answered()};$("#fc").onclick=e=>{e.preventDefault();if(NQ.D.length)sheet()};$("#ft").onclick=e=>{e.preventDefault();window.scrollTo(0,0)};
 })();

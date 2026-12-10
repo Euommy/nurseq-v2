@@ -35,4 +35,3 @@ service cloud.firestore {
 
 ## Week 13 (Elimination, Infection and Inflammation)
 - 115 questions are in `data/extra-questions.json` (ids 100300 to 100414) under "Week 13: Elimination, Infection and Inflammation".
-- `lecture-wk13.html` and `assets/lecture-wk13/` hold 32 photos of the Week 13 lecture slides, linked from the header ("Week 13 photos").
