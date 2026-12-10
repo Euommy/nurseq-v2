@@ -1709,5 +1709,2119 @@
 "r": "Infants cannot report symptoms. Fever, vomiting, poor feeding and irritability are common, and a catheter or suprapubic specimen avoids contamination.",
 "n": "Infant UTI looks like fever of unknown source.",
 "id": 100231
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "A first-year student asks why the kidneys are \"much more than a urine factory.\" Which statement best uses the lecture mnemonic WET BED?",
+"o": [
+"They store urine and control voiding through the detrusor muscle",
+"They only remove nitrogen waste and water",
+"They regulate Water, Electrolytes, Toxin removal, Blood pressure, Erythropoietin and vitamin D metabolism, and Acid-base balance",
+"They filter blood only when blood pressure is above 140 mmHg"
+],
+"a": [
+2
+],
+"r": "WET BED lists what the kidneys do: Water balance, Electrolyte balance, Toxin removal, Blood pressure control (renin), Erythropoietin production, Vitamin D activation, and Acid-base balance. Kidney disease therefore causes fluid overload, hyperkalemia, uremia, hypertension, anemia, bone disease and metabolic acidosis. The other options describe only one function (or the bladder), so they miss the multi-system effect.",
+"n": "When a stem says \"kidney failure\", predict every WET BED consequence. Anemia (low erythropoietin) and hypocalcemia (low active vitamin D) are the two that students forget.",
+"id": 100300
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "A client with chronic kidney disease has a hemoglobin of 82 g/L and bone pain. Which two WET BED functions are most directly impaired?",
+"o": [
+"Toxin removal and water balance",
+"Erythropoietin production and vitamin D metabolism",
+"Electrolyte balance and bladder storage",
+"Blood pressure control and acid-base balance"
+],
+"a": [
+1
+],
+"r": "Peritubular cells make erythropoietin (low level means normocytic anemia). The kidney converts vitamin D to its active form (low level means low calcium absorption, secondary hyperparathyroidism and renal bone disease). Water, toxin, BP and acid-base problems cause other signs such as edema, uremia, hypertension and acidosis.",
+"n": "Anemia plus bone pain in a kidney client points to the \"E\" and \"D\" in WET BED.",
+"id": 100301
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "What is the correct sequence of urine formation?",
+"o": [
+"Filtration, excretion, reabsorption, secretion",
+"Filtration, reabsorption, secretion, excretion",
+"Secretion, filtration, reabsorption, excretion",
+"Reabsorption, filtration, secretion, excretion"
+],
+"a": [
+1
+],
+"r": "Blood is filtered at the glomerulus (plasma without cells or large proteins), the tubules reabsorb most water, glucose and electrolytes, the tubules secrete extra H+, K+ and drugs, and what remains is excreted as urine. Glomerular disease damages the first step, so protein and red cells leak through; tubular disease damages the second and third steps.",
+"n": "Filter, reabsorb, secrete, excrete. Link glomerulus to protein and RBC leak; link tubule to concentrating and electrolyte problems.",
+"id": 100302
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "The lecture asks how glomeruli are altered in glomerulonephritis. Which finding best reflects damaged glomerular filtration membranes?",
+"o": [
+"Hematuria and proteinuria with decreased urine output",
+"Dysuria and urgency with cloudy urine",
+"Painless inability to start the urine stream",
+"Dilute urine with a low specific gravity and polyuria only"
+],
+"a": [
+0
+],
+"r": "Inflamed, leaky glomeruli let RBCs and protein into the filtrate (cola-coloured urine, foamy urine), while the reduced filtration rate causes oliguria, sodium and water retention, edema and hypertension. Dysuria and urgency describe lower urinary tract infection; hesitancy suggests outlet obstruction.",
+"n": "Glomerulus equals blood and protein. Bladder or urethra equals burning, frequency, urgency.",
+"id": 100303
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "A 7-year-old, Ethan, has periorbital and leg edema, cola-coloured urine, BP 138/85, HR 110, bibasilar crackles and decreased urine output for 2 days. His mother says he had a sore throat 2 weeks ago. Which condition is most likely?",
+"o": [
+"Acute post-streptococcal glomerulonephritis",
+"Minimal change nephrotic syndrome",
+"Acute pyelonephritis",
+"Hemolytic uremic syndrome after gastroenteritis"
+],
+"a": [
+0
+],
+"r": "Edema, hypertension, hematuria (dark brown urine) and oliguria, 1 to 3 weeks after streptococcal pharyngitis, is the classic nephritic picture of acute post-streptococcal glomerulonephritis (immune complexes deposit in the glomeruli and activate complement, so C3 is low). Nephrotic syndrome produces heavy proteinuria and severe edema but usually not hypertension, hematuria or recent strep. Pyelonephritis would show fever, flank pain and pyuria.",
+"n": "Recent sore throat or impetigo plus cola urine plus edema plus hypertension equals post-strep GN. Latent period: 1 to 3 weeks after pharyngitis, 3 to 6 weeks after skin infection.",
+"id": 100304
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "Which laboratory results support the diagnosis of acute post-streptococcal glomerulonephritis in Ethan?",
+"o": [
+"Urine WBC casts with positive nitrites",
+"Serum albumin below 20 g/L with a very high LDL as the only findings",
+"Low C3 complement and elevated ASO titre",
+"High C3 complement and negative ASO"
+],
+"a": [
+2
+],
+"r": "Complement is consumed during immune complex activation, so C3 is low (it usually normalizes in 6 to 8 weeks). ASO or anti-DNase B confirms recent group A strep. Urinalysis shows RBCs, RBC casts and mild-to-moderate protein. Nitrites and WBC casts suggest infection of the urinary tract or kidney. Severe hypoalbuminemia and hyperlipidemia indicate nephrotic syndrome.",
+"n": "Low C3 + high ASO + RBC casts equals post-strep GN. WBC casts equals pyelonephritis.",
+"id": 100305
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "Ethan is admitted. Which nursing intervention is the priority?",
+"o": [
+"Apply heat to the flanks for comfort",
+"Begin a high-protein, high-potassium diet",
+"Encourage 3 L of oral fluids daily to flush the kidneys",
+"Monitor BP, daily weight, strict intake and output, and lung sounds for fluid overload"
+],
+"a": [
+3
+],
+"r": "The danger is fluid overload (crackles, tachycardia, hypertension), which can progress to hypertensive encephalopathy, heart failure and pulmonary edema. Fluids are restricted and sodium is restricted; protein and potassium are limited only if oliguria or azotemia is present. Daily weight at the same time and scale is the best measure of fluid status.",
+"n": "Children with GN: treat the volume. BP, weight, I&O, lung sounds, headache or visual changes (warning of hypertensive encephalopathy).",
+"id": 100306
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "The slide asks \"Why are children more prone to fluid overload in glomerulonephritis?\" Which explanation is best?",
+"o": [
+"Children have more nephrons than adults",
+"Children drink more fluids than adults",
+"Children have a smaller total body fluid reserve, a higher fluid turnover and immature kidneys and cardiovascular compensation, so retained sodium and water quickly cause edema, hypertension and pulmonary congestion",
+"Children do not produce antidiuretic hormone"
+],
+"a": [
+2
+],
+"r": "Children have a higher proportion of body water, a higher metabolic and fluid-turnover rate, and less cardiac and renal reserve. When glomerular filtration drops, sodium and water are retained and spread rapidly into the interstitium and lungs. The other statements are not correct physiology.",
+"n": "In pediatrics, even small fluid errors matter: use mL/kg, accurate I&O and daily weights.",
+"id": 100307
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "Which teaching point should be given to Ethan's mother about home care of post-streptococcal glomerulonephritis?",
+"o": [
+"The kidneys will always fail, so plan for dialysis",
+"Give ibuprofen for headaches",
+"Limit salt, follow the fluid plan, weigh daily, check BP, report decreased urine, severe headache, vomiting, vision change or dark urine, and finish all prescribed antibiotics",
+"Return to full activity and a normal diet immediately"
+],
+"a": [
+2
+],
+"r": "Most children recover fully with supportive care. Sodium restriction, daily weights, BP monitoring and prompt reporting of worsening signs (encephalopathy, heart failure, rising creatinine) are key. NSAIDs reduce renal blood flow and can worsen kidney injury, so avoid them unless prescribed.",
+"n": "Prognosis in children is excellent. Adults have a worse outcome. Always avoid NSAIDs in kidney injury.",
+"id": 100308
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "How does acute glomerulonephritis (nephritic) differ from nephrotic syndrome? Select the statement that is correct.",
+"o": [
+"Nephritic: hematuria, hypertension, oliguria and mild-to-moderate proteinuria; nephrotic: massive proteinuria, hypoalbuminemia, generalized edema and hyperlipidemia",
+"Both cause painless hematuria only",
+"Nephritic: massive proteinuria and normal BP; nephrotic: hematuria and hypertension",
+"Nephrotic syndrome always follows a streptococcal infection"
+],
+"a": [
+0
+],
+"r": "Nephritic syndrome is inflammation (blood, hypertension, reduced GFR). Nephrotic syndrome is a protein-leak syndrome (more than 3.5 g/day in adults, frothy urine, low albumin, edema, high lipids, infection risk from IgG loss, hypercoagulability). Minimal change disease is the common childhood cause and is steroid-responsive.",
+"n": "Nephritic equals \"blood and pressure\". Nephrotic equals \"protein and puffiness\".",
+"id": 100309
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "A child with nephrotic syndrome has generalized edema and is on prednisone. Which finding requires immediate follow-up?",
+"o": [
+"Weight loss of 0.5 kg as edema resolves",
+"Frothy urine",
+"Fever of 38.8 °C with abdominal pain",
+"Appetite improvement"
+],
+"a": [
+2
+],
+"r": "Children with nephrotic syndrome (loss of immunoglobulins plus steroid immunosuppression) are at high risk of peritonitis and sepsis. Fever and abdominal pain are an emergency. Frothy urine is expected, weight loss means diuresis is working, and an improved appetite is a common steroid effect.",
+"n": "Nephrotic plus steroids plus fever means treat as infection until proven otherwise.",
+"id": 100310
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "Which client with a glomerular disease would the nurse suspect has Goodpasture syndrome?",
+"o": [
+"Man with colicky flank pain radiating to the groin",
+"Young man with hemoptysis, dyspnea and rapidly rising creatinine with hematuria",
+"Woman with painless hematuria and weight loss",
+"Child with sore throat, then edema"
+],
+"a": [
+1
+],
+"r": "Goodpasture syndrome (anti-glomerular basement membrane disease) attacks both lung and glomerular basement membranes, causing pulmonary hemorrhage plus rapidly progressive glomerulonephritis. Treatment includes plasmapheresis, corticosteroids and cyclophosphamide.",
+"n": "Lung plus kidney together = Goodpasture. RPGN = crescents on biopsy and a rapid fall in GFR over days to weeks.",
+"id": 100311
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "A client with end-stage kidney disease has a K+ of 6.8 mmol/L and peaked T waves. What is the first priority?",
+"o": [
+"A renal diet consult",
+"Fluid restriction teaching",
+"Calcium gluconate IV to stabilize the cardiac membrane",
+"Sodium polystyrene by mouth"
+],
+"a": [
+2
+],
+"r": "Hyperkalemia with ECG change is life-threatening. IV calcium protects the myocardium within minutes (it does not lower K+). Next steps are insulin plus dextrose, salbutamol, then removal (dialysis, loop diuretic, binders). Diet teaching comes later.",
+"n": "ECG changes first stabilize (calcium), then shift (insulin/glucose), then remove (dialysis).",
+"id": 100312
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "Which urinary finding is the earliest sign of diabetic nephropathy?",
+"o": [
+"Gross hematuria",
+"Glycosuria alone",
+"Oliguria",
+"Microalbuminuria"
+],
+"a": [
+3
+],
+"r": "Persistent microalbuminuria (urine albumin-to-creatinine ratio 3 mg/mmol or higher) appears years before overt proteinuria and falling eGFR. ACE inhibitors or ARBs, an SGLT2 inhibitor, tight BP control and glycemic control slow progression.",
+"n": "Screen every diabetic yearly with urine ACR and eGFR.",
+"id": 100313
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "A client with polycystic kidney disease asks about the risk to family. Which response is most accurate?",
+"o": [
+"\"It is caused by repeated UTIs.\"",
+"\"This is autosomal recessive and only affects boys.\"",
+"\"The adult form is autosomal dominant, so each child has a 50% chance; genetic counselling is available.\"",
+"\"It cannot be inherited.\""
+],
+"a": [
+2
+],
+"r": "Adult polycystic kidney disease (PKD1/PKD2) is autosomal dominant. Features: flank pain, hematuria, UTIs, hypertension, palpable enlarged kidneys, progression to kidney failure, and a risk of cerebral (berry) aneurysm. Avoid contact sports and control BP.",
+"n": "PKD means enlarged cystic kidneys, hypertension and a risk of ruptured berry aneurysm (sudden severe headache).",
+"id": 100314
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "A client reports sudden severe colicky left flank pain radiating to the groin with nausea and hematuria. Which diagnostic test is most useful first?",
+"o": [
+"Non-contrast CT of the abdomen and pelvis",
+"IV pyelogram with dye",
+"Cystoscopy",
+"Renal biopsy"
+],
+"a": [
+0
+],
+"r": "Non-contrast CT is the most sensitive test to detect kidney stones and obstruction. Ultrasound is preferred in pregnancy and children. Stones are managed with analgesia (NSAID such as ketorolac if renal function is normal), 2 to 3 L fluids, strain the urine, alpha-blocker (tamsulosin) for distal stones, and lithotripsy or ureteroscopy if the stone is large, infected or obstructing.",
+"n": "Obstruction plus infection is a urologic emergency (infected obstructed kidney): decompress urgently.",
+"id": 100315
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "A client with a kidney stone also has fever 39.2 °C, HR 118 and BP 86/50. Which action is most urgent?",
+"o": [
+"Administer ketorolac and discharge",
+"Sepsis recognition and escalation: blood cultures, lactate, IV antibiotics, IV fluids and urgent urologic decompression",
+"Strain the urine",
+"Increase oral fluids"
+],
+"a": [
+1
+],
+"r": "An infected obstructed system can become urosepsis within hours, because antibiotics cannot reach the pooled infected urine. The obstruction must be relieved (ureteral stent or percutaneous nephrostomy) while sepsis bundles are started.",
+"n": "\"Pus under pressure\" requires drainage. Antibiotics alone do not fix an obstruction.",
+"id": 100316
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section A. Elimination concepts, WET BED and glomerular disease",
+"c": "",
+"q": "After extracorporeal shock wave lithotripsy, which finding is expected?",
+"o": [
+"Urinary retention with no urine for 12 hours",
+"Severe unrelieved colic with oliguria",
+"Fever of 39 °C",
+"Hematuria for 1 to 2 days and flank bruising"
+],
+"a": [
+3
+],
+"r": "Mild hematuria and bruising are expected as fragments pass. Fever, absent urine or severe unrelieved pain may indicate infection, obstruction by stone fragments (steinstrasse) or bleeding, and need reporting.",
+"n": "Teach: increase fluids, strain urine, expect pink urine, report fever or no urine.",
+"id": 100317
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section B. Infection and inflammation (Concepts 22 and 23)",
+"c": "",
+"q": "Which sequence lists the chain of infection in the correct order?",
+"o": [
+"Agent, mode of transmission, reservoir, host, exit, entry",
+"Infectious agent, reservoir, portal of exit, mode of transmission, portal of entry, susceptible host",
+"Susceptible host, agent, reservoir, portal of entry, mode, exit",
+"Reservoir, infectious agent, portal of entry, mode of transmission, portal of exit, susceptible host"
+],
+"a": [
+1
+],
+"r": "The six links are infectious agent, reservoir, portal of exit, mode of transmission, portal of entry, susceptible host. Infection control breaks a link: hand hygiene breaks transmission, catheter removal removes a portal of entry, immunization protects the host.",
+"n": "For a CAUTI stem, the catheter is the portal of entry and biofilm is the reservoir.",
+"id": 100318
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section B. Infection and inflammation (Concepts 22 and 23)",
+"c": "",
+"q": "Which is the most effective single measure to prevent healthcare-associated infection?",
+"o": [
+"Hand hygiene at the right moments",
+"Wearing gloves for all contacts",
+"Prophylactic antibiotics for every client",
+"Isolating all clients with fever"
+],
+"a": [
+0
+],
+"r": "Hand hygiene (alcohol-based hand rub if hands are not visibly soiled, soap and water if visibly soiled or after caring for a client with C. difficile) is the most effective way to prevent transmission. Gloves are not a substitute.",
+"n": "Moments: before initial client contact, before aseptic procedures, after body-fluid exposure risk, after client contact, and after contact with the client's surroundings.",
+"id": 100319
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section B. Infection and inflammation (Concepts 22 and 23)",
+"c": "",
+"q": "A client with C. difficile diarrhea is on contact precautions. Which hand hygiene is correct after care?",
+"o": [
+"Hand rub followed by gloves",
+"No hand hygiene if gloves were worn",
+"Alcohol-based hand rub only",
+"Washing with soap and water"
+],
+"a": [
+3
+],
+"r": "C. difficile forms spores that alcohol does not kill. Soap and water physically remove spores. Use a sporicidal (bleach-based) cleaner for the room and dedicated equipment.",
+"n": "C. diff = soap and water + contact (gown and gloves).",
+"id": 100320
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section B. Infection and inflammation (Concepts 22 and 23)",
+"c": "",
+"q": "Which client requires airborne precautions with an N95 respirator and a negative-pressure room?",
+"o": [
+"MRSA wound infection",
+"Influenza with fever",
+"Pertussis",
+"Suspected pulmonary tuberculosis with cavitary lesion"
+],
+"a": [
+3
+],
+"r": "TB, measles and varicella (disseminated zoster) spread by airborne droplet nuclei and need airborne precautions. Influenza and pertussis are droplet (surgical mask within 2 metres), MRSA is contact.",
+"n": "\"My Chicken Takes Measles\": varicella, TB, measles are airborne.",
+"id": 100321
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section B. Infection and inflammation (Concepts 22 and 23)",
+"c": "",
+"q": "Which laboratory result best supports a severe bacterial infection?",
+"o": [
+"WBC 14 × 10⁹/L with 15% bands (left shift)",
+"Platelets 250 × 10⁹/L",
+"WBC 7 × 10⁹/L with 2% eosinophils",
+"Lymphocytes 40%"
+],
+"a": [
+0
+],
+"r": "Increased immature neutrophils (bands) show the marrow is releasing young cells to meet demand: a left shift. Eosinophils rise in allergy or parasites, lymphocytes in viral infection. Procalcitonin and CRP rise in bacterial infection.",
+"n": "Left shift = bands = bacterial.",
+"id": 100322
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section B. Infection and inflammation (Concepts 22 and 23)",
+"c": "",
+"q": "A client with a UTI has a temperature of 38.9 °C. What does fever do in the inflammatory response?",
+"o": [
+"It is caused by histamine alone",
+"It is an unwanted symptom that is always harmful",
+"Pyrogens (IL-1, IL-6, TNF) reset the hypothalamic set point, which enhances immune function and slows bacterial growth",
+"It indicates a viral infection only"
+],
+"a": [
+2
+],
+"r": "Cytokines released by macrophages act on the hypothalamus through prostaglandin E2. Fever is protective but raises metabolic demand (about 10% more oxygen per °C), so older or cardiac clients may need treatment, and fluids must be increased.",
+"n": "Antipyretics lower the set point (acetaminophen). Never give aspirin to children (Reye syndrome).",
+"id": 100323
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section B. Infection and inflammation (Concepts 22 and 23)",
+"c": "",
+"q": "Which are the cardinal signs of acute inflammation? Select all that apply.",
+"o": [
+"Redness (rubor)",
+"Heat (calor)",
+"Swelling (tumor)",
+"Pain (dolor)",
+"Loss of function (functio laesa)",
+"Bradycardia"
+],
+"a": [
+0,
+1,
+2,
+3,
+4
+],
+"r": "Vasodilation and increased capillary permeability (histamine, bradykinin, prostaglandins) produce redness, heat and swelling; pain comes from chemical mediators and pressure on nerve endings; swelling and pain reduce function. Bradycardia is not a sign of inflammation (tachycardia accompanies fever).",
+"n": "Five cardinal signs: rubor, calor, tumor, dolor, functio laesa.",
+"id": 100324
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section B. Infection and inflammation (Concepts 22 and 23)",
+"c": "",
+"q": "Which sequence of cells arriving at an injury site is correct?",
+"o": [
+"Macrophages, then neutrophils",
+"Neutrophils first (hours), then macrophages (24 to 48 hours)",
+"Platelets only",
+"Eosinophils first, then lymphocytes"
+],
+"a": [
+1
+],
+"r": "Neutrophils arrive within 6 to 24 hours and phagocytose bacteria; macrophages follow, clean debris, and orchestrate repair and the adaptive response.",
+"n": "Neutrophils are the first responders, so increased neutrophils indicate acute bacterial inflammation.",
+"id": 100325
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section B. Infection and inflammation (Concepts 22 and 23)",
+"c": "",
+"q": "A client with arthritis takes naproxen. Which finding is a priority concern?",
+"o": [
+"Black tarry stools and a decreasing hemoglobin",
+"Reduced joint swelling",
+"Mild stomach upset taken with food",
+"Needing to take it twice daily"
+],
+"a": [
+0
+],
+"r": "NSAIDs inhibit COX-1 and COX-2, which reduces prostaglandins that protect the gastric mucosa and renal blood flow. GI bleeding (melena) is a serious adverse effect. NSAIDs are also nephrotoxic and raise BP.",
+"n": "Avoid NSAIDs in kidney disease, GI bleeding, anticoagulation and heart failure.",
+"id": 100326
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section B. Infection and inflammation (Concepts 22 and 23)",
+"c": "",
+"q": "A client with pyelonephritis is prescribed acetaminophen for fever and flank pain. Why is it preferred over ibuprofen for this client?",
+"o": [
+"It has stronger anti-inflammatory action",
+"It has no maximum daily dose",
+"It treats the bacterial infection",
+"It reduces fever and pain without reducing renal blood flow or irritating the GI tract"
+],
+"a": [
+3
+],
+"r": "In acute kidney infection with possible dehydration and sepsis, NSAIDs can reduce renal perfusion and cause acute kidney injury. Acetaminophen has no anti-inflammatory effect but is safe for the kidney. Limit to 4 g/day from all sources (lower for liver disease or older adults).",
+"n": "Kidney infection plus dehydration plus NSAID = AKI risk.",
+"id": 100327
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section B. Infection and inflammation (Concepts 22 and 23)",
+"c": "",
+"q": "A client on long-term prednisone develops a UTI but has no fever. Which explanation is most accurate?",
+"o": [
+"Prednisone raises temperature",
+"Prednisone protects against infection",
+"Corticosteroids suppress inflammation and fever, so infection can be masked",
+"The client cannot have a UTI"
+],
+"a": [
+2
+],
+"r": "Steroids reduce cytokines, neutrophil migration and fever, which masks signs of infection while increasing infection risk. Other effects include hyperglycemia, adrenal suppression (never stop abruptly), osteoporosis and mood change.",
+"n": "Immunosuppressed or older clients: infection can present with confusion or low-grade changes, not fever.",
+"id": 100328
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section B. Infection and inflammation (Concepts 22 and 23)",
+"c": "",
+"q": "Which is the best explanation of the difference between inflammation and infection?",
+"o": [
+"Inflammation only occurs with bacteria",
+"They are the same process",
+"Inflammation is the body's response to injury or microbes, while infection is invasion and multiplication of a pathogen; infection always triggers inflammation but inflammation does not always mean infection",
+"Infection is a response to inflammation"
+],
+"a": [
+2
+],
+"r": "Burns, trauma, gout and surgery cause sterile inflammation. An infection is a pathogen causing tissue damage. Cultures, procalcitonin and clinical picture help separate them.",
+"n": "Red, hot, swollen joint may be gout or septic arthritis. Look for fever, source and cultures.",
+"id": 100329
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section B. Infection and inflammation (Concepts 22 and 23)",
+"c": "",
+"q": "Which statement best describes sepsis?",
+"o": [
+"Life-threatening organ dysfunction caused by a dysregulated host response to infection",
+"Any infection with a fever",
+"Presence of bacteria in the urine",
+"Fever plus leukocytosis"
+],
+"a": [
+0
+],
+"r": "Sepsis-3 defines sepsis as infection plus an acute rise in SOFA of 2 or more (organ dysfunction). Septic shock is sepsis with persisting hypotension requiring vasopressors to keep MAP at 65 mmHg or higher and lactate above 2 mmol/L despite adequate fluids. qSOFA (RR 22 or more, altered mentation, SBP 100 or less) is a bedside screen.",
+"n": "Sepsis = infection + organ dysfunction. Septic shock = needs vasopressor + lactate > 2.",
+"id": 100330
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "The lecture classifies UTIs. Which pairing is correct?",
+"o": [
+"Complicated UTI means any UTI that causes pain",
+"Pyelonephritis equals upper tract infection with systemic signs; cystitis and urethritis equal lower tract infection with local symptoms",
+"Cystitis equals upper tract infection; pyelonephritis equals lower tract infection",
+"Uncomplicated UTI occurs only in men"
+],
+"a": [
+1
+],
+"r": "Upper UTI (renal parenchyma, pelvis, ureters) causes fever, chills, flank pain, nausea and vomiting. Lower UTI (bladder, urethra) causes dysuria, frequency, urgency and suprapubic pain. Uncomplicated UTI occurs in a healthy, non-pregnant woman with a normal urinary tract; complicated UTI is associated with obstruction, stones, catheters, diabetes, pregnancy, immunosuppression, men, or a neurogenic bladder.",
+"n": "Fever + flank pain = upper. Burning + frequency without fever = lower.",
+"id": 100331
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "Which is the most common causative organism of community-acquired UTI?",
+"o": [
+"Escherichia coli",
+"Staphylococcus aureus",
+"Candida albicans",
+"Pseudomonas aeruginosa"
+],
+"a": [
+0
+],
+"r": "E. coli from bowel flora accounts for about 80% of uncomplicated UTIs. Pseudomonas, Klebsiella, Proteus, Enterococcus and Candida are more frequent in catheterized, hospitalized or complicated cases.",
+"n": "Women wipe front to back because the anus is the reservoir and the short female urethra is close by.",
+"id": 100332
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "Why are women at higher risk of UTI than men?",
+"o": [
+"Larger bladder",
+"Longer urethra",
+"Higher urine acidity",
+"Shorter urethra close to the vagina and anus"
+],
+"a": [
+3
+],
+"r": "The female urethra is about 4 cm, so bacteria ascend easily. Other risks: sexual intercourse, spermicide or diaphragm, menopause (loss of estrogen and a change in vaginal flora), pregnancy, catheters, diabetes, obstruction and incomplete emptying.",
+"n": "In men, a UTI is considered complicated and suggests prostatic or structural problems.",
+"id": 100333
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "An older adult in long-term care is newly confused and fell yesterday. Temperature is 37.2 °C. Which action is most appropriate?",
+"o": [
+"Assess for infection including urinalysis if urinary symptoms or systemic signs exist, check vital signs, hydration, glucose, medications and other causes of delirium",
+"Assume dementia progression",
+"Give an antibiotic for any positive dipstick",
+"Apply restraints"
+],
+"a": [
+0
+],
+"r": "Older adults often present atypically (confusion, falls, functional decline, incontinence) and may not have fever. But asymptomatic bacteriuria is common, so a positive urine test alone is not an indication for antibiotics; look for other causes of delirium (DIAPPERS includes infection, medications, impaction, retention) and systemic signs.",
+"n": "Do not treat asymptomatic bacteriuria in older adults, except in pregnancy and before urologic procedures with mucosal bleeding.",
+"id": 100334
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "Which clients should be treated for asymptomatic bacteriuria? Select all that apply.",
+"o": [
+"Pregnant woman",
+"Client before a transurethral resection of the prostate",
+"Older nursing-home resident with positive dipstick and no symptoms",
+"Client with an indwelling catheter and cloudy urine but no symptoms",
+"Healthy premenopausal woman with positive culture and no symptoms"
+],
+"a": [
+0,
+1
+],
+"r": "Treatment is recommended in pregnancy (risk of pyelonephritis, preterm birth) and before urologic procedures where mucosal bleeding is expected. In others, treatment causes resistance, C. difficile infection and adverse effects without benefit.",
+"n": "Antimicrobial stewardship: treat the patient, not the culture.",
+"id": 100335
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "Which urinalysis result most strongly supports a bacterial UTI?",
+"o": [
+"Isolated RBCs with RBC casts",
+"Glucose 4+ and ketones",
+"Specific gravity 1.030 and yellow colour",
+"Positive leukocyte esterase and nitrite with bacteria and WBCs"
+],
+"a": [
+3
+],
+"r": "Leukocyte esterase indicates pyuria; nitrite indicates gram-negative bacteria reducing nitrate. Culture confirms the organism and sensitivities. RBC casts suggest glomerular disease; glucose and ketones suggest diabetes; specific gravity relates to hydration.",
+"n": "WBC casts = kidney (pyelonephritis). RBC casts = glomerulus.",
+"id": 100336
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "Which technique provides the most reliable urine specimen for culture from a woman who can void?",
+"o": [
+"Urine from the bedpan",
+"Midstream clean-catch after cleansing the meatus front to back, labelled and sent promptly",
+"A specimen that has stood at room temperature for 3 hours",
+"First portion of urine in the container"
+],
+"a": [
+1
+],
+"r": "Midstream collection after cleansing minimizes contamination by perineal flora. Specimens left at room temperature allow bacteria to multiply (false positive); refrigerate or send within 1 to 2 hours. Collect before antibiotics when possible but never delay antibiotics in sepsis.",
+"n": "Culture before antibiotics, but in sepsis antibiotics must not be delayed.",
+"id": 100337
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "A nurse must obtain a urine specimen from a client with an indwelling catheter. What is correct?",
+"o": [
+"Disconnect the catheter from the tubing",
+"Open the drainage bag and pour out a sample",
+"Clamp the tubing, cleanse the sampling port with an antiseptic swab, and aspirate with a sterile syringe",
+"Use urine from the bag that has been hanging all night"
+],
+"a": [
+2
+],
+"r": "Maintaining a closed system prevents CAUTI. Urine for culture should be taken from the sampling port using aseptic technique (or from a freshly replaced catheter if it has been in place more than 2 weeks, per practice guidelines).",
+"n": "Never break the closed system, never collect from the bag.",
+"id": 100338
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "The nurse prepares to collect a urine culture from a 9-month-old girl with fever. Which method is preferred?",
+"o": [
+"Sterile urethral catheterization (or suprapubic aspiration)",
+"Adhesive bag collection",
+"Cotton ball in the diaper",
+"Clean-catch midstream"
+],
+"a": [
+0
+],
+"r": "Bag specimens are often contaminated by skin flora and are unreliable for culture. Catheter or suprapubic specimens are recommended for non-toilet-trained children being investigated for UTI (Canadian Paediatric Society, AAP). Febrile UTI in children under 2 is typically followed by renal and bladder ultrasound.",
+"n": "Infants with UTI have nonspecific signs: fever, irritability, vomiting, poor feeding, foul urine.",
+"id": 100339
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "Which first-line oral treatment is appropriate for an uncomplicated lower UTI in a healthy, non-pregnant woman?",
+"o": [
+"No treatment and cranberry only",
+"Ciprofloxacin for 6 weeks",
+"IV vancomycin for 14 days",
+"Nitrofurantoin for 5 days (or TMP-SMX for 3 days, or fosfomycin single dose, depending on resistance and allergy)"
+],
+"a": [
+3
+],
+"r": "Canadian stewardship guidance supports nitrofurantoin 100 mg twice daily for 5 days, TMP-SMX DS twice daily for 3 days if local resistance is low, or fosfomycin 3 g once. The lecture table lists short courses of TMP-SMX or nitrofurantoin for uncomplicated UTI (1 to 3 days) and a longer course (7 to 14 days) with a fluoroquinolone for complicated UTI. Use the duration your instructor gives on the exam, and know that current guidelines favor shorter courses.",
+"n": "Uncomplicated = short course. Complicated = longer course, culture-directed. Fluoroquinolones are reserved for complicated infection because of tendon, QT, CNS and C. diff risks.",
+"id": 100340
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "A client starting nitrofurantoin asks about side effects. Which instruction is correct?",
+"o": [
+"\"Take with food or milk; urine may turn dark yellow-brown; report cough, fever or shortness of breath (pulmonary reaction) and numbness (neuropathy).\"",
+"\"Take on an empty stomach.\"",
+"\"It is safe with any level of kidney function.\"",
+"\"Take only if you feel pain.\""
+],
+"a": [
+0
+],
+"r": "Food improves absorption and reduces nausea. Nitrofurantoin is contraindicated or avoided with significantly reduced kidney function because it will not reach effective urinary concentrations and toxicity increases. Long-term use can cause lung fibrosis, hepatitis and neuropathy.",
+"n": "Brown urine = nitrofurantoin. Orange urine = phenazopyridine.",
+"id": 100341
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "A client taking TMP-SMX for a UTI develops a diffuse rash with mouth sores and fever. What is the priority action?",
+"o": [
+"Give with food",
+"Continue the drug and apply cream",
+"Increase the dose",
+"Hold the drug and notify the provider immediately (possible Stevens-Johnson syndrome)"
+],
+"a": [
+3
+],
+"r": "Sulfonamides are a leading cause of severe cutaneous reactions. Mucosal lesions plus rash plus fever are a medical emergency. TMP-SMX can also cause hyperkalemia, bone marrow suppression and interacts with warfarin (raises INR).",
+"n": "Rash plus mucosal involvement = stop the drug.",
+"id": 100342
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "A client taking ciprofloxacin reports sudden pain in the back of the ankle. Which action is correct?",
+"o": [
+"Encourage walking to loosen the tendon",
+"Stop the drug, rest the leg and notify the provider (possible Achilles tendinitis or rupture)",
+"Take an antacid to improve absorption",
+"Apply a heat pack and continue"
+],
+"a": [
+1
+],
+"r": "Fluoroquinolone-associated tendon rupture is more likely in older adults, corticosteroid users and transplant clients. Other risks: QT prolongation, hypoglycemia, CNS effects, aortic aneurysm, C. diff. Calcium, magnesium, iron and antacids chelate the drug, so separate by 2 hours before or 6 hours after.",
+"n": "Fluoroquinolone + tendon pain = stop and report.",
+"id": 100343
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "A client takes phenazopyridine for dysuria. Which statement shows correct understanding?",
+"o": [
+"\"It relieves pain but does not treat infection, and it will turn my urine orange-red and may stain my clothes or contact lenses.\"",
+"\"I can take this for 2 weeks.\"",
+"\"I will not need an antibiotic.\"",
+"\"This will cure my infection.\""
+],
+"a": [
+0
+],
+"r": "Phenazopyridine is a urinary analgesic that numbs the bladder lining. It should be used for no more than 2 days with antibiotics. It can interfere with urinalysis dipstick results and is avoided in renal impairment.",
+"n": "Phenazopyridine masks symptoms; the antibiotic treats the infection.",
+"id": 100344
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "Which teaching helps prevent recurrent UTI? Select all that apply.",
+"o": [
+"Void every 3 to 4 hours and do not delay",
+"Wipe front to back",
+"Void soon after intercourse",
+"Maintain adequate hydration",
+"Use bubble baths and feminine sprays",
+"Complete the full antibiotic course"
+],
+"a": [
+0,
+1,
+2,
+3,
+5
+],
+"r": "Frequent emptying flushes bacteria, front-to-back wiping reduces fecal contamination, post-coital voiding clears urethral bacteria, and adequate fluids dilute urine. Irritating products damage the mucosa. Stopping antibiotics early leads to relapse and resistance. For recurrent UTI (3 or more per year) providers may use low-dose prophylaxis (TMP-SMX, nitrofurantoin) or vaginal estrogen after menopause.",
+"n": "Cranberry products may modestly reduce recurrence but do not treat an active infection.",
+"id": 100345
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "A client with an indwelling catheter has cloudy urine, fever and suprapubic pain. Which CAUTI prevention measure should have been in place?",
+"o": [
+"Replacing the catheter weekly",
+"Keeping the drainage bag on the bed",
+"Daily review of whether the catheter is still necessary, with prompt removal",
+"Routine bladder irrigation every shift"
+],
+"a": [
+2
+],
+"r": "The bundle (CDC/HICPAC, SHEA/IDSA 2022): insert only for appropriate indications, use aseptic technique, keep a closed system, secure the catheter, keep the bag below the bladder and off the floor, empty regularly, maintain hand hygiene, and remove as soon as possible. Duration is the biggest risk factor.",
+"n": "Best CAUTI prevention: remove the catheter.",
+"id": 100346
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "Which are appropriate indications for an indwelling urinary catheter? Select all that apply.",
+"o": [
+"Acute urinary retention or obstruction",
+"Strict hourly output in a client with septic shock",
+"Sacral wound healing in an incontinent client",
+"Convenience of staff",
+"Perioperative use for selected procedures",
+"Incontinence alone"
+],
+"a": [
+0,
+1,
+2,
+4
+],
+"r": "Accepted indications include retention or obstruction, critically ill clients needing precise output, perioperative needs, healing of stage 3 or 4 sacral wounds in incontinent clients, and end-of-life comfort. Incontinence alone and convenience are not appropriate; use external catheters, scheduled toileting or absorbent products.",
+"n": "If you cannot justify the catheter, ask for it to be removed.",
+"id": 100347
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "Which finding after removal of a long-term indwelling catheter requires follow-up?",
+"o": [
+"No void after 6 to 8 hours with suprapubic fullness",
+"Feeling of relief",
+"Voiding 200 mL within 6 hours",
+"Mild urgency on first void"
+],
+"a": [
+0
+],
+"r": "Failure to void after removal indicates retention. Bladder scan, then intermittent catheterization per protocol. Retention causes overflow incontinence, infection and hydronephrosis.",
+"n": "Bladder scan residual > 100 to 150 mL after voiding is abnormal.",
+"id": 100348
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "A client has a urinary tract infection and a history of heart failure with a fluid restriction of 1.5 L. What is the best response to \"I must drink 3 L to flush the infection\"?",
+"o": [
+"\"Drink only tea.\"",
+"\"Encourage fluids within the restriction your provider set, and discuss with the provider how to balance both.\"",
+"\"Do not drink at all.\"",
+"\"Yes, increase to 3 L.\""
+],
+"a": [
+1
+],
+"r": "Fluids help clear bacteria but must be individualized. In heart failure or kidney failure, fluid overload is the greater danger. Always follow the prescribed restriction.",
+"n": "Standard advice (2 to 3 L) assumes no heart or kidney contraindication.",
+"id": 100349
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "Which findings differentiate cystitis from interstitial cystitis?",
+"o": [
+"Interstitial cystitis has a positive urine culture and responds to antibiotics",
+"Interstitial cystitis only affects men",
+"Interstitial cystitis (bladder pain syndrome) has chronic pelvic pain relieved by voiding, urgency and frequency with negative cultures; antibiotics do not help",
+"Both have fever"
+],
+"a": [
+2
+],
+"r": "Interstitial cystitis is a chronic bladder pain syndrome with a negative culture. Management: bladder diary, avoiding triggers (caffeine, alcohol, acidic foods, spicy foods, smoking), bladder training, pelvic floor therapy, oral pentosan polysulfate and intravesical therapy.",
+"n": "Chronic pain + sterile urine = think interstitial cystitis.",
+"id": 100350
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section C. UTI: classification, assessment and treatment",
+"c": "",
+"q": "A client has urethritis with a urethral discharge. Which statement is accurate?",
+"o": [
+"It requires no treatment",
+"It is always caused by E. coli",
+"It may be caused by sexually transmitted organisms (Chlamydia, Neisseria gonorrhoeae) so partners need testing and treatment",
+"It is not contagious"
+],
+"a": [
+2
+],
+"r": "Urethritis may be infectious (chlamydia, gonorrhea, Trichomonas, HSV) or non-infectious. Nursing care includes treatment, partner notification, abstinence until treatment is complete, condom use and screening for other STIs.",
+"n": "Urethritis is a public-health reportable concern (chlamydia, gonorrhea).",
+"id": 100351
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section D. Case: Ms. Emily Chen, 28-year-old with burning and back pain",
+"c": "Case: Ms. Emily Chen, 28-year-old with burning on urination and back pain (lecture case).",
+"q": "Ms. Emily Chen, 28, says \"I have burning when I urinate and my back hurts.\" She reports right flank pain (dull, persistent), dysuria, frequency and urgency, fever and chills, nausea with decreased appetite, and fatigue. She has had no recent antibiotics and no prior stones or UTIs. Which subjective cue is most concerning for upper tract involvement?",
+"o": [
+"No previous history of UTI",
+"Dysuria",
+"Right-sided dull persistent flank pain with fever and chills",
+"Urinary frequency and urgency"
+],
+"a": [
+2
+],
+"r": "Dysuria, frequency and urgency identify urinary tract involvement but do not tell the level. Flank pain with fever and chills indicates the infection has ascended to the kidney (pyelonephritis). Nausea and fatigue show a systemic response.",
+"n": "Stage 1 of the CJM: recognize cues. Flank pain plus systemic signs = upper tract.",
+"id": 100352
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section D. Case: Ms. Emily Chen, 28-year-old with burning and back pain",
+"c": "Case: Ms. Emily Chen, 28-year-old with burning on urination and back pain (lecture case).",
+"q": "On examination, Ms. Chen has T 38.7 °C, HR 105, right costovertebral angle tenderness and suprapubic tenderness. Creatinine and BUN are normal. Which cue is the highest priority?",
+"o": [
+"Fever with tachycardia and right CVA tenderness suggesting systemic infection of the kidney",
+"Normal creatinine",
+"Nausea",
+"Suprapubic tenderness"
+],
+"a": [
+0
+],
+"r": "Fever with tachycardia signals a systemic inflammatory response that can progress to sepsis; CVA tenderness localizes the infection. Suprapubic tenderness and nausea are moderate-priority cues, and normal creatinine/BUN is reassuring but must be trended.",
+"n": "In the lecture, Stage 2 prioritizes cues: High = fever, CVA tenderness, dysuria/frequency, leukocytosis, UA findings. Moderate = nausea, tachycardia, suprapubic tenderness, normal renal function.",
+"id": 100353
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section D. Case: Ms. Emily Chen, 28-year-old with burning and back pain",
+"c": "Case: Ms. Emily Chen, 28-year-old with burning on urination and back pain (lecture case).",
+"q": "Ms. Chen's WBC is 14 × 10⁹/L and urinalysis shows leukocyte esterase, nitrites, bacteria and pyuria. How should the nurse interpret these results?",
+"o": [
+"Normal findings",
+"Leukocytosis indicates a systemic inflammatory response, and the UA confirms a urinary infection",
+"Kidney failure",
+"Dehydration only"
+],
+"a": [
+1
+],
+"r": "Neutrophilic leukocytosis shows a systemic response, and leukocyte esterase plus nitrite plus bacteria confirm bacterial UTI. Culture with sensitivity must be collected before antibiotics. Blood cultures are sent when pyelonephritis is suspected with systemic signs or sepsis risk.",
+"n": "Urine culture + blood cultures before antibiotics if it will not delay treatment.",
+"id": 100354
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section D. Case: Ms. Emily Chen, 28-year-old with burning and back pain",
+"c": "Case: Ms. Emily Chen, 28-year-old with burning on urination and back pain (lecture case).",
+"q": "Ms. Chen asks \"Do I need imaging?\" Which statement is most accurate for acute pyelonephritis in a healthy 28-year-old?",
+"o": [
+"Imaging is not routine; use renal ultrasound for suspected obstruction (stone, history of stones) and CT with contrast for recurrent or complicated infection, no improvement after 48 to 72 hours, or severe or atypical illness",
+"Everyone needs a CT immediately",
+"X-ray is the best test",
+"Imaging is never indicated"
+],
+"a": [
+0
+],
+"r": "The lecture's imaging table: suspected obstruction means renal and bladder ultrasound (detects hydronephrosis without radiation); recurrent or complicated infection means CT abdomen and pelvis with contrast (finds abscess, obstruction, abnormality); no improvement after 48 to 72 hours of therapy means ultrasound or CT; severe systemic illness or atypical presentation means CT as indicated.",
+"n": "Persistent fever after 72 hours of the right antibiotic = look for obstruction or abscess.",
+"id": 100355
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section D. Case: Ms. Emily Chen, 28-year-old with burning and back pain",
+"c": "Case: Ms. Emily Chen, 28-year-old with burning on urination and back pain (lecture case).",
+"q": "Which hypothesis should the nurse prioritize as most likely for Ms. Chen?",
+"o": [
+"Appendicitis",
+"Acute uncomplicated pyelonephritis (upper UTI)",
+"Uncomplicated cystitis",
+"Renal calculi"
+],
+"a": [
+1
+],
+"r": "Stage 3 (prioritize hypotheses): 1) acute pyelonephritis (fever, flank pain, CVA tenderness, WBC 14, positive UA); 2) complicated pyelonephritis with obstruction or abscess (severe pain, persistent fever, abnormal renal function); 3) uncomplicated lower UTI (dysuria, frequency, urgency, fever absent or mild); 4) urosepsis or bacteremia (fever, tachycardia, rising WBC); 5) renal calculi, musculoskeletal pain or right-sided appendicitis (pain character, hematuria, no pyuria).",
+"n": "Rank hypotheses by likelihood and by danger. Keep sepsis on the list.",
+"id": 100356
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section D. Case: Ms. Emily Chen, 28-year-old with burning and back pain",
+"c": "Case: Ms. Emily Chen, 28-year-old with burning on urination and back pain (lecture case).",
+"q": "Which orders are appropriate for Ms. Chen's initial treatment? Select all that apply.",
+"o": [
+"Ceftriaxone 1 g IV (empiric)",
+"Acetaminophen for fever and mild pain",
+"Oral or IV hydration",
+"Ondansetron for nausea",
+"Heat pack and relaxation as non-pharmacologic pain measures",
+"Withhold all fluids"
+],
+"a": [
+0,
+1,
+2,
+3,
+4
+],
+"r": "Empiric IV ceftriaxone covers common uropathogens until culture results are available; oral fluoroquinolone is an alternative (when local resistance is low and no contraindication). Acetaminophen reduces fever; opioid analgesia is reserved for severe pain; ondansetron controls nausea so she can take fluids and oral medication; heat and relaxation help comfort. Withholding fluid risks dehydration and AKI.",
+"n": "Stage 4: generate solutions that address each problem: infection (antibiotic), fever and pain (acetaminophen), hydration, nausea (antiemetic), comfort.",
+"id": 100357
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section D. Case: Ms. Emily Chen, 28-year-old with burning and back pain",
+"c": "Case: Ms. Emily Chen, 28-year-old with burning on urination and back pain (lecture case).",
+"q": "Which outcome is most appropriate for Ms. Chen within 48 to 72 hours?",
+"o": [
+"Temperature 38 to 39 °C and constant pain",
+"Positive blood culture",
+"Admission to ICU",
+"Afebrile (below 38 °C), pain controlled at or below goal, tolerating fluids and medication, and improving urinary symptoms"
+],
+"a": [
+3
+],
+"r": "Stage 4 outcomes must be measurable and time-bound. Improvement within 48 to 72 hours confirms the antibiotic is effective; failure should prompt reassessment, culture review and imaging.",
+"n": "Evaluate: Improving, Declining or Unchanged. Unchanged at 72 h = reassess.",
+"id": 100358
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section D. Case: Ms. Emily Chen, 28-year-old with burning and back pain",
+"c": "Case: Ms. Emily Chen, 28-year-old with burning on urination and back pain (lecture case).",
+"q": "Six hours later, Ms. Chen has BP 84/48, HR 124, RR 26, temperature 39.4 °C and is drowsy. Which stage 6 interpretation is correct?",
+"o": [
+"Unchanged",
+"Expected side effect of ceftriaxone",
+"Declining: possible urosepsis, so escalate immediately",
+"Improving"
+],
+"a": [
+2
+],
+"r": "Hypotension, tachycardia, tachypnea and altered mentation meet sepsis criteria (qSOFA 3). Activate the sepsis pathway: call the provider or rapid response, lactate, blood cultures, broad-spectrum antibiotic within 1 hour, 30 mL/kg crystalloid, oxygen, continuous monitoring and hourly urine output, vasopressor (norepinephrine) if MAP stays below 65 after fluids.",
+"n": "Declining client: notify, intervene, then document.",
+"id": 100359
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section D. Case: Ms. Emily Chen, 28-year-old with burning and back pain",
+"c": "Case: Ms. Emily Chen, 28-year-old with burning on urination and back pain (lecture case).",
+"q": "Ms. Chen has no improvement after 72 hours and has persistent fever. Which alternative from the lecture's Stage 6 table is most appropriate?",
+"o": [
+"Increase fluids only",
+"Stop antibiotics",
+"Order imaging (ultrasound or CT) to look for obstruction or abscess, review cultures and consider changing to a broader-spectrum IV antibiotic",
+"Discharge home"
+],
+"a": [
+2
+],
+"r": "Persistent fever after 48 to 72 hours of appropriate therapy suggests resistant organism, undrained abscess or obstruction. Alternatives in the lecture: broaden IV antibiotics if cultures show resistance, IV fluid bolus for hypotension, urologic consult for obstruction, NSAIDs only if renal function is normal and acetaminophen is not enough, and admission with IV therapy when oral intake is not tolerated.",
+"n": "Reassess the diagnosis when the treatment is not working.",
+"id": 100360
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section D. Case: Ms. Emily Chen, 28-year-old with burning and back pain",
+"c": "Case: Ms. Emily Chen, 28-year-old with burning on urination and back pain (lecture case).",
+"q": "Ms. Chen is stable and ready for discharge on oral antibiotics. Which statement shows teaching was effective?",
+"o": [
+"\"I should hold my urine as long as possible.\"",
+"\"I will finish all the antibiotic, drink fluids, take acetaminophen for fever or pain, and return for chills, vomiting, worsening flank pain or no urine.\"",
+"\"I can stop when I feel better.\"",
+"\"I will use NSAIDs for 2 weeks.\""
+],
+"a": [
+1
+],
+"r": "Teach adherence, hydration, symptom recognition and return precautions; arrange follow-up culture if symptoms persist. Complete the course even after symptoms resolve.",
+"n": "Discharge teaching: medication, hydration, prevention, red flags, follow-up.",
+"id": 100361
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section D. Case: Ms. Emily Chen, 28-year-old with burning and back pain",
+"c": "Case: Ms. Emily Chen, 28-year-old with burning on urination and back pain (lecture case).",
+"q": "Ms. Chen's culture grows E. coli resistant to ciprofloxacin but sensitive to ceftriaxone. Which action reflects safe practice?",
+"o": [
+"Stop all treatment",
+"Double the ciprofloxacin",
+"Continue ciprofloxacin",
+"Notify the provider and continue or change to an effective agent per culture"
+],
+"a": [
+3
+],
+"r": "Culture and sensitivity direct therapy. Resistance means a likely treatment failure. Always communicate results that change therapy.",
+"n": "Culture result = action item.",
+"id": 100362
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section D. Case: Ms. Emily Chen, 28-year-old with burning and back pain",
+"c": "Case: Ms. Emily Chen, 28-year-old with burning on urination and back pain (lecture case).",
+"q": "What is the primary reason the nurse collects a urine culture before giving the first antibiotic dose to Ms. Chen, but does not wait for the result?",
+"o": [
+"Antibiotics can sterilize the urine and lower culture yield; the specimen should be collected first when this does not delay treatment, and empiric therapy is started without waiting for results",
+"Cultures replace the urinalysis",
+"Antibiotic administration cannot start until the culture is done",
+"Insurance requires it"
+],
+"a": [
+0
+],
+"r": "Collecting a culture first allows pathogen-targeted therapy later. The first dose is not delayed when the client is septic.",
+"n": "Collect, then treat; if sepsis, treat now and collect simultaneously.",
+"id": 100363
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section E. Pyelonephritis, urosepsis and ICU care",
+"c": "",
+"q": "Which manifestations are most consistent with acute pyelonephritis? Select all that apply.",
+"o": [
+"Fever and chills",
+"Flank or costovertebral angle pain",
+"Nausea and vomiting",
+"Pyuria with WBC casts",
+"Painless hematuria with weight loss",
+"Bradycardia"
+],
+"a": [
+0,
+1,
+2,
+3
+],
+"r": "Pyelonephritis causes systemic infection signs, flank pain and WBC casts (formed in the tubules). Painless hematuria with weight loss suggests malignancy. Tachycardia, not bradycardia, is expected.",
+"n": "WBC casts are the specific sign of renal parenchymal infection.",
+"id": 100364
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section E. Pyelonephritis, urosepsis and ICU care",
+"c": "",
+"q": "Which client with a UTI has the greatest risk for urosepsis?",
+"o": [
+"A 70-year-old man with diabetes, an indwelling catheter and an obstructing stone",
+"A pregnant woman with negative cultures",
+"A 30-year-old man with mild urethritis",
+"A 25-year-old woman with dysuria only"
+],
+"a": [
+0
+],
+"r": "Obstruction, instrumentation, diabetes, advanced age and immunosuppression increase the chance of bacteremia. Obstructed infected urine needs urgent drainage.",
+"n": "Obstruction + infection = emergency.",
+"id": 100365
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section E. Pyelonephritis, urosepsis and ICU care",
+"c": "",
+"q": "A client with pyelonephritis has T 39.1 °C, HR 120, RR 26, BP 82/46, lactate 4.6 mmol/L. Which action is performed first according to the sepsis bundle?",
+"o": [
+"Wait for urine culture results",
+"Order a renal ultrasound for next morning",
+"Give oral antibiotics and discharge",
+"Start oxygen as needed, obtain IV access, draw blood cultures and lactate, and give broad-spectrum antibiotics within 1 hour while starting a 30 mL/kg crystalloid bolus"
+],
+"a": [
+3
+],
+"r": "Surviving Sepsis Campaign: for sepsis with hypotension or lactate of 4 mmol/L or higher, give 30 mL/kg of crystalloid within the first 3 hours, obtain cultures before antibiotics if no delay, give antimicrobials as soon as possible (within 1 hour for septic shock), measure lactate and repeat if elevated, and start norepinephrine if MAP remains below 65 mmHg.",
+"n": "Hour-1 bundle: lactate, cultures, antibiotics, fluids, vasopressors if needed.",
+"id": 100366
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section E. Pyelonephritis, urosepsis and ICU care",
+"c": "",
+"q": "After 2 L of crystalloid, the septic client's MAP is 58 mmHg. Which drug is first-line to maintain MAP at 65 mmHg or higher?",
+"o": [
+"Dopamine",
+"Phenylephrine",
+"Dobutamine",
+"Norepinephrine"
+],
+"a": [
+3
+],
+"r": "Norepinephrine is the recommended first-line vasopressor in septic shock. Vasopressin may be added to reduce norepinephrine dose. Give through a central line if possible; if peripheral, use a good-quality large vein and monitor the site for extravasation.",
+"n": "Check the IV site often: norepinephrine extravasation causes tissue necrosis; the antidote is phentolamine.",
+"id": 100367
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section E. Pyelonephritis, urosepsis and ICU care",
+"c": "",
+"q": "Why is a mean arterial pressure of 65 mmHg targeted in septic shock?",
+"o": [
+"It prevents fever",
+"It is easy to measure",
+"It is the average normal blood pressure",
+"It maintains perfusion pressure to vital organs, including the kidneys, brain and heart"
+],
+"a": [
+3
+],
+"r": "Below a MAP of about 65, autoregulation fails and organs become hypoperfused, leading to AKI, ischemia and lactic acidosis. MAP = (SBP + 2 × DBP) ÷ 3.",
+"n": "MAP 65 or more and urine output at least 0.5 mL/kg/h.",
+"id": 100368
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section E. Pyelonephritis, urosepsis and ICU care",
+"c": "",
+"q": "What does a rising lactate in the septic client indicate?",
+"o": [
+"Normal exercise response",
+"Improved perfusion",
+"Anaerobic metabolism from tissue hypoperfusion",
+"Dehydration only"
+],
+"a": [
+2
+],
+"r": "When oxygen delivery falls, cells convert pyruvate to lactate. A lactate above 2 mmol/L indicates hypoperfusion; above 4 mmol/L predicts high mortality. Repeat within 2 to 4 hours to confirm clearance.",
+"n": "Falling lactate = response to resuscitation.",
+"id": 100369
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section E. Pyelonephritis, urosepsis and ICU care",
+"c": "",
+"q": "A septic client is receiving gentamicin and has a creatinine rise from 80 to 140 µmol/L, and decreased urine output. Which action is a priority?",
+"o": [
+"Give ibuprofen for pain",
+"Continue and recheck tomorrow",
+"Encourage oral fluids only",
+"Report promptly: possible aminoglycoside nephrotoxicity or septic AKI, review drug levels and nephrotoxins, and monitor urine output"
+],
+"a": [
+3
+],
+"r": "AKI can come from sepsis (hypoperfusion), contrast, aminoglycosides or NSAIDs. Stop or adjust nephrotoxins, monitor trough levels, maintain perfusion and strictly measure urine output. KDIGO defines AKI as a rise in creatinine of 26 µmol/L or more within 48 hours or a urine output below 0.5 mL/kg/h for 6 hours.",
+"n": "Nephrotoxins: aminoglycosides, NSAIDs, IV contrast, vancomycin, amphotericin.",
+"id": 100370
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section E. Pyelonephritis, urosepsis and ICU care",
+"c": "",
+"q": "A client with urosepsis has urine output of 15 mL/h over 3 hours (weight 80 kg). What does the nurse conclude?",
+"o": [
+"It is below 0.5 mL/kg/h (40 mL/h) and indicates inadequate renal perfusion that requires notification",
+"It is expected",
+"It means the Foley is not necessary",
+"It is dehydration only and should be ignored"
+],
+"a": [
+0
+],
+"r": "Minimum acceptable output is 0.5 mL/kg/h. 80 kg × 0.5 = 40 mL/h. Oliguria in sepsis signals hypoperfusion or AKI. Check catheter patency, then fluid status and BP, and notify the provider.",
+"n": "First check the catheter for kinks or clots; then think about perfusion.",
+"id": 100371
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section E. Pyelonephritis, urosepsis and ICU care",
+"c": "",
+"q": "A client with an obstructing 8 mm stone, fever, tachycardia and hypotension is admitted to the ICU. Which intervention treats the source?",
+"o": [
+"Bladder irrigation",
+"Oral hydration",
+"Higher doses of acetaminophen",
+"Urgent decompression by ureteral stent or percutaneous nephrostomy, with antibiotics and resuscitation"
+],
+"a": [
+3
+],
+"r": "Source control is a pillar of sepsis management (ideally within 6 to 12 hours). Definitive stone treatment is delayed until the sepsis resolves.",
+"n": "Antibiotics + drainage = cure for infected obstruction.",
+"id": 100372
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section E. Pyelonephritis, urosepsis and ICU care",
+"c": "",
+"q": "After relief of a long-standing urinary obstruction, the client voids 300 mL/h. What should the nurse monitor?",
+"o": [
+"Post-obstructive diuresis: hypovolemia, hypokalemia, hyponatremia and hypomagnesemia, with hourly output, weights and electrolytes",
+"Nothing; this is normal",
+"Hyperkalemia only",
+"Urinary retention"
+],
+"a": [
+0
+],
+"r": "After relief of obstruction, retained solutes and fluid cause a brisk diuresis (more than 200 mL/h for 2 consecutive hours). Replace fluid cautiously per protocol and monitor electrolytes and BP.",
+"n": "Obstruction relieved = watch for polyuria and electrolyte loss.",
+"id": 100373
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section E. Pyelonephritis, urosepsis and ICU care",
+"c": "",
+"q": "Which assessment finding in a septic client indicates worsening organ dysfunction? Select all that apply.",
+"o": [
+"New confusion",
+"Platelets falling from 220 to 70 × 10⁹/L",
+"Urine output below 0.5 mL/kg/h",
+"Bilirubin rising",
+"SpO₂ falling with new oxygen requirement",
+"Heart rate falling from 112 to 96 after fluids with MAP rising"
+],
+"a": [
+0,
+1,
+2,
+3,
+4
+],
+"r": "These reflect brain, coagulation (DIC), kidney, liver and lung dysfunction (SOFA components). Improvement in HR with rising MAP after fluids is a positive response.",
+"n": "SOFA: respiration, coagulation, liver, cardiovascular, CNS, renal.",
+"id": 100374
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section E. Pyelonephritis, urosepsis and ICU care",
+"c": "",
+"q": "A client in septic shock from a urinary source develops oozing from IV sites, petechiae and platelets 40 × 10⁹/L, prolonged PT/aPTT and elevated D-dimer. Which complication is likely?",
+"o": [
+"Disseminated intravascular coagulation",
+"Hemophilia",
+"Allergic reaction",
+"Thrombocytosis"
+],
+"a": [
+0
+],
+"r": "Sepsis triggers widespread clotting with consumption of platelets and clotting factors, which causes both bleeding and microthrombi. Treat the cause, and support with blood products if bleeding.",
+"n": "DIC: low platelets and fibrinogen, high D-dimer, long PT/aPTT.",
+"id": 100375
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section E. Pyelonephritis, urosepsis and ICU care",
+"c": "",
+"q": "A catheterized ICU client has a urine culture growing Candida in a catheter specimen without symptoms. What is the best action?",
+"o": [
+"Irrigate with antiseptic",
+"Increase the catheter size",
+"Discuss with provider; often remove or replace the catheter and avoid antifungals unless symptomatic, neutropenic or before urologic procedure",
+"Start IV amphotericin"
+],
+"a": [
+2
+],
+"r": "Asymptomatic candiduria generally does not need treatment. Removing the catheter is the most effective step.",
+"n": "Treat symptoms and risk, not the number.",
+"id": 100376
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section E. Pyelonephritis, urosepsis and ICU care",
+"c": "",
+"q": "A client with pyelonephritis is ordered IV ceftriaxone but reports a prior anaphylactic reaction to penicillin. What is the best action?",
+"o": [
+"Give it",
+"Give half the dose",
+"Clarify the allergy and notify the provider before giving",
+"Give it with diphenhydramine"
+],
+"a": [
+2
+],
+"r": "Cross-reactivity between penicillin and third-generation cephalosporins is low (less than 2%) but a severe reaction history warrants provider review of the allergy and alternative choice. Never administer before clarifying.",
+"n": "Check the allergy before the first dose; \"clarify, then act\".",
+"id": 100377
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section E. Pyelonephritis, urosepsis and ICU care",
+"c": "",
+"q": "Which statement about recurrent pyelonephritis and imaging is correct?",
+"o": [
+"Imaging is never needed",
+"A CT is always done first for first-time cystitis",
+"Recurrent or complicated infection prompts CT or ultrasound to look for stones, reflux, strictures, abscess or structural abnormality",
+"Contrast is safe in everyone"
+],
+"a": [
+2
+],
+"r": "Recurrent infection suggests an anatomic or functional cause. Contrast CT needs hydration and renal function check, especially in diabetes, metformin use and CKD.",
+"n": "Hold nephrotoxins and ensure hydration around contrast.",
+"id": 100378
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section F. Pediatric and special population UTI",
+"c": "",
+"q": "Which finding is most likely in a 3-month-old with a UTI?",
+"o": [
+"Frequency counted by the parent",
+"Dysuria and urgency",
+"Fever, irritability, poor feeding, vomiting or foul-smelling urine",
+"Flank pain localized by the infant"
+],
+"a": [
+2
+],
+"r": "Infants cannot describe dysuria; signs are nonspecific. Any febrile infant needs thorough evaluation including urine (catheter specimen). Toilet-trained children can show enuresis, frequency, dysuria, abdominal pain.",
+"n": "Unexplained fever in an infant: think UTI.",
+"id": 100379
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section F. Pediatric and special population UTI",
+"c": "",
+"q": "A child has a febrile UTI. Which teaching helps prevent recurrence?",
+"o": [
+"Bubble baths daily",
+"Restrict fluids",
+"Avoid all follow-up",
+"Wipe front to back, avoid bubble baths, encourage regular voiding and fluids, treat constipation and complete antibiotics"
+],
+"a": [
+3
+],
+"r": "Constipation and infrequent voiding (dysfunctional elimination) contribute to UTI. Vesicoureteral reflux is evaluated with ultrasound first and voiding cystourethrogram if abnormal or recurrent.",
+"n": "First febrile UTI in a child under 2 years: ultrasound.",
+"id": 100380
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section F. Pediatric and special population UTI",
+"c": "",
+"q": "Which vesicoureteral reflux finding is described correctly?",
+"o": [
+"Narrowing of the urethra",
+"Backflow of urine from the bladder up the ureters toward the kidneys, which increases the risk of pyelonephritis and renal scarring",
+"Backflow from the urethra into the vagina",
+"Absence of urine production"
+],
+"a": [
+1
+],
+"r": "Reflux exposes the kidney to infected urine. Management includes antibiotics, prophylaxis in selected cases, and monitoring or surgery for high-grade reflux.",
+"n": "Reflux + infection = scarring. Scarring = hypertension and CKD later.",
+"id": 100381
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section F. Pediatric and special population UTI",
+"c": "",
+"q": "A pregnant woman at 20 weeks has a positive urine culture without symptoms. What is the correct plan?",
+"o": [
+"Treat with a pregnancy-safe antibiotic because untreated bacteriuria can cause pyelonephritis, preterm labour and low birth weight",
+"Wait for symptoms",
+"No treatment is needed",
+"Use ciprofloxacin"
+],
+"a": [
+0
+],
+"r": "Pregnancy causes ureteral dilation and urinary stasis. Safe options include cephalexin, amoxicillin-clavulanate or nitrofurantoin (avoid near term); TMP-SMX and fluoroquinolones are generally avoided. Pyelonephritis in pregnancy requires admission.",
+"n": "Pregnancy is the main exception to \"do not treat asymptomatic bacteriuria\".",
+"id": 100382
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section F. Pediatric and special population UTI",
+"c": "",
+"q": "An older man with benign prostatic hyperplasia has recurrent UTIs and a bladder scan residual of 300 mL. Which problem is most likely driving infections?",
+"o": [
+"Overactive immune system",
+"Incomplete bladder emptying from outlet obstruction",
+"Use of cotton underwear",
+"Excess fluid intake"
+],
+"a": [
+1
+],
+"r": "Residual urine is a culture medium. Treat the obstruction (alpha-blocker, 5-alpha-reductase inhibitor, surgery) and use double voiding. Complicated UTI in men needs a longer antibiotic course.",
+"n": "Incomplete emptying equals stasis equals infection.",
+"id": 100383
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section G. Lewis Chapter 48 and other high-yield renal and bladder conditions",
+"c": "",
+"q": "A client with a pelvic fracture has blood at the urethral meatus. Which action is correct before inserting a urinary catheter?",
+"o": [
+"Insert a smaller catheter",
+"Insert the catheter and report",
+"Do not insert; notify the provider because urethral injury must be excluded (retrograde urethrogram)",
+"Irrigate the urethra"
+],
+"a": [
+2
+],
+"r": "Blood at the meatus, a high-riding prostate or perineal ecchymosis suggest urethral disruption. A blind catheter can convert a partial tear to a complete one.",
+"n": "Blood at the meatus = no blind Foley.",
+"id": 100384
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section G. Lewis Chapter 48 and other high-yield renal and bladder conditions",
+"c": "",
+"q": "A client has gross painless hematuria and a 40-pack-year smoking history. Which condition should the nurse suspect?",
+"o": [
+"Interstitial cystitis",
+"Bladder cancer",
+"Nephrotic syndrome",
+"Cystitis"
+],
+"a": [
+1
+],
+"r": "Painless hematuria in a smoker is bladder cancer until proven otherwise; diagnosis is by cystoscopy with biopsy. Treatment: transurethral resection, intravesical BCG for non-invasive disease, cystectomy with urinary diversion for invasive disease.",
+"n": "Painless hematuria = cancer until proven otherwise. Painful = infection or stone.",
+"id": 100385
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section G. Lewis Chapter 48 and other high-yield renal and bladder conditions",
+"c": "",
+"q": "A client with an ileal conduit has a stoma that is dark purple to black. What is the priority?",
+"o": [
+"Irrigate the stoma",
+"Notify the surgeon immediately because this suggests ischemia",
+"Apply a tight pouch",
+"Normal; document"
+],
+"a": [
+1
+],
+"r": "A healthy stoma is pink to red and moist. Dark or dusky colour indicates inadequate blood supply and needs urgent evaluation. Mucus in the urine from an ileal conduit is normal because bowel segment is used.",
+"n": "Stoma colour = perfusion. Healthy: beefy red or pink.",
+"id": 100386
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section G. Lewis Chapter 48 and other high-yield renal and bladder conditions",
+"c": "",
+"q": "A client with a new ileal conduit asks about urine appearance. Which finding is normal?",
+"o": [
+"Gross blood after the first week",
+"Fever and foul odour",
+"Mucus shreds in the urine",
+"No urine for 12 hours"
+],
+"a": [
+2
+],
+"r": "The conduit is made from intestine and produces mucus. Hematuria, fever, flank pain, foul odour and absent output must be reported. Teach pouch changes, skin care, hydration, and signs of infection.",
+"n": "Urostomy output should be at least 30 mL/h early post-op. Report less.",
+"id": 100387
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section G. Lewis Chapter 48 and other high-yield renal and bladder conditions",
+"c": "",
+"q": "Which statement best describes the classic triad of renal cell carcinoma?",
+"o": [
+"Edema, hypertension, oliguria",
+"Hematuria, flank pain and a palpable flank mass",
+"Fever, chills, rash",
+"Dysuria, frequency, urgency"
+],
+"a": [
+1
+],
+"r": "Fewer than 10% present with the full triad; many are found incidentally by imaging. Risk factors: smoking, obesity, hypertension, and dialysis. Treatment is partial or radical nephrectomy.",
+"n": "Post-nephrectomy: monitor urine output from the remaining kidney, pain and respiratory status (the flank incision causes shallow breathing).",
+"id": 100388
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section G. Lewis Chapter 48 and other high-yield renal and bladder conditions",
+"c": "",
+"q": "After a unilateral nephrectomy, which finding is most concerning on the first postoperative day?",
+"o": [
+"Mild incisional pain",
+"Hypoactive bowel sounds",
+"Urine output 60 mL/h",
+"Urine output 10 mL/h for 2 hours"
+],
+"a": [
+3
+],
+"r": "The remaining kidney must compensate. Output below 30 mL/h (or 0.5 mL/kg/h) suggests hypovolemia, obstruction or AKI and needs notification. Hypoactive bowel sounds are common early after retroperitoneal surgery.",
+"n": "Output less than 30 mL/h = notify.",
+"id": 100389
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section G. Lewis Chapter 48 and other high-yield renal and bladder conditions",
+"c": "",
+"q": "Which client condition is most likely to cause a prerenal AKI?",
+"o": [
+"Glomerulonephritis",
+"Hypovolemia from hemorrhage or sepsis",
+"Acute tubular necrosis by contrast",
+"Bilateral ureteral obstruction by stones"
+],
+"a": [
+1
+],
+"r": "Prerenal causes reduce blood flow to the kidney (hypovolemia, hypotension, heart failure). Intrarenal causes damage the nephron (ATN, glomerulonephritis, nephrotoxins). Postrenal causes obstruct outflow (stones, BPH, tumours).",
+"n": "Prerenal = flow, intrarenal = nephron, postrenal = plumbing.",
+"id": 100390
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section G. Lewis Chapter 48 and other high-yield renal and bladder conditions",
+"c": "",
+"q": "A client with bilateral renal artery stenosis is prescribed an ACE inhibitor. What is the concern?",
+"o": [
+"Hypoglycemia",
+"Acute kidney injury because efferent arteriolar dilation drops filtration pressure when renal perfusion is already low",
+"Hyperthermia",
+"Hypernatremia"
+],
+"a": [
+1
+],
+"r": "With reduced afferent flow, efferent constriction by angiotensin II maintains GFR. ACE inhibitors and ARBs remove this and can precipitate AKI and hyperkalemia. Monitor creatinine and potassium after starting.",
+"n": "Renovascular hypertension: abdominal bruit, resistant hypertension.",
+"id": 100391
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section G. Lewis Chapter 48 and other high-yield renal and bladder conditions",
+"c": "",
+"q": "A client with kidney stones asks about diet. Which instruction is correct for calcium oxalate stones?",
+"o": [
+"Maintain normal dietary calcium, limit sodium and animal protein, limit high-oxalate foods (spinach, rhubarb, nuts), and drink at least 2.5 to 3 L daily",
+"Eliminate all dietary calcium",
+"Increase vitamin C supplements",
+"Restrict fluids"
+],
+"a": [
+0
+],
+"r": "Low calcium intake increases oxalate absorption and stone risk. High fluid intake dilutes urine. Uric acid stones need purine restriction and urine alkalinization; struvite stones are associated with urease-producing infections such as Proteus.",
+"n": "Stones: hydrate, limit sodium, strain urine, report fever.",
+"id": 100392
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section G. Lewis Chapter 48 and other high-yield renal and bladder conditions",
+"c": "",
+"q": "Which test best confirms hydronephrosis?",
+"o": [
+"ECG",
+"Urine culture",
+"Serum sodium",
+"Renal ultrasound"
+],
+"a": [
+3
+],
+"r": "Ultrasound shows dilation of the collecting system without radiation or contrast. It is the first-line test for suspected obstruction.",
+"n": "Ultrasound for obstruction, CT for stones or abscess.",
+"id": 100393
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section G. Lewis Chapter 48 and other high-yield renal and bladder conditions",
+"c": "",
+"q": "A client with a urethral stricture has a weak stream and straining. Which complication is most likely if untreated?",
+"o": [
+"Hyperthyroidism",
+"Kidney stones in the brain",
+"Hyponatremia",
+"Urinary retention, infection and hydronephrosis"
+],
+"a": [
+3
+],
+"r": "Outflow obstruction raises bladder pressure, causing residual urine, UTI and back-pressure on the kidneys.",
+"n": "Weak stream + incomplete emptying = obstruction.",
+"id": 100394
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section G. Lewis Chapter 48 and other high-yield renal and bladder conditions",
+"c": "",
+"q": "Which urinary finding in a client with a neurogenic bladder and recurrent UTIs would the nurse teach as a reason to seek care? Select all that apply.",
+"o": [
+"Fever or chills",
+"New foul-smelling, cloudy urine with increased spasms",
+"Autonomic dysreflexia symptoms (sudden severe headache, hypertension, flushing) in spinal cord injury above T6",
+"Clear urine with usual output"
+],
+"a": [
+0,
+1,
+2
+],
+"r": "In spinal cord injury above T6, a UTI or distended bladder can trigger autonomic dysreflexia, a hypertensive emergency. First actions: sit the client upright, loosen tight clothing, check the bladder and catheter patency, then call the provider.",
+"n": "Dysreflexia: sit up, find the trigger (bladder first), treat BP.",
+"id": 100395
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section G. Lewis Chapter 48 and other high-yield renal and bladder conditions",
+"c": "",
+"q": "Which client demonstrates a type of urinary incontinence that responds best to pelvic floor (Kegel) exercises?",
+"o": [
+"Leaks with coughing or sneezing (stress incontinence)",
+"Cannot reach the bathroom in time because of arthritis (functional)",
+"Constant dribbling from a full bladder (overflow)",
+"Sudden strong urge with large volume (urge)"
+],
+"a": [
+0
+],
+"r": "Stress incontinence is caused by a weak pelvic floor or urethral sphincter. Teach tightening the pelvic floor muscles for 5 to 10 seconds, relaxing the same time, about 10 repetitions several times daily. Urge incontinence uses bladder training and antimuscarinics; overflow needs treatment of retention; functional needs environmental adaptation.",
+"n": "Match the type: stress = strengthen, urge = train, overflow = drain, functional = access.",
+"id": 100396
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section G. Lewis Chapter 48 and other high-yield renal and bladder conditions",
+"c": "",
+"q": "Which mnemonic helps recall the reversible causes of transient urinary incontinence in older adults?",
+"o": [
+"FAST",
+"MONA",
+"RACE",
+"DIAPPERS"
+],
+"a": [
+3
+],
+"r": "DIAPPERS: Delirium, Infection, Atrophic vaginitis/urethritis, Pharmaceuticals (diuretics, sedatives, anticholinergics), Psychological (depression), Excess urine output (hyperglycemia, HF), Restricted mobility, Stool impaction.",
+"n": "Always check for stool impaction and medications before labelling incontinence permanent.",
+"id": 100397
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section G. Lewis Chapter 48 and other high-yield renal and bladder conditions",
+"c": "",
+"q": "A client has had a Foley catheter removed and passes 40 mL every 20 minutes with a firm suprapubic mass. What is the most likely problem and first action?",
+"o": [
+"Overflow incontinence from retention; perform a bladder scan and follow the catheterization protocol",
+"Polyuria; encourage fluids",
+"Urge incontinence; give an anticholinergic",
+"Stress incontinence; teach Kegels"
+],
+"a": [
+0
+],
+"r": "Frequent small voids with a distended bladder are overflow. Anticholinergics would worsen retention. Assess first with a bladder scan.",
+"n": "Small frequent voids + palpable bladder = retention until proven otherwise.",
+"id": 100398
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section G. Lewis Chapter 48 and other high-yield renal and bladder conditions",
+"c": "",
+"q": "Screening for colorectal cancer, a Giddens elimination concept, recommends a fecal immunochemical test (FIT) at what interval for average-risk adults aged 50 to 74 in Canada?",
+"o": [
+"Every month",
+"Every 2 years",
+"Never",
+"Every 10 years"
+],
+"a": [
+1
+],
+"r": "Canadian Task Force guidance for adults 50 to 74 at average risk is FIT every 2 years (or flexible sigmoidoscopy every 10 years). Positive FIT requires colonoscopy.",
+"n": "Bowel elimination teaching includes screening, fibre, fluids, activity and constipation prevention.",
+"id": 100399
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section G. Lewis Chapter 48 and other high-yield renal and bladder conditions",
+"c": "",
+"q": "A client on opioids has hard stools and has not had a bowel movement in 4 days. Which is the best prevention strategy?",
+"o": [
+"Scheduled stimulant laxative with a stool softener, fluids, activity and fibre as tolerated",
+"Increase opioids",
+"Restrict fluids",
+"Bulk fibre only without fluids"
+],
+"a": [
+0
+],
+"r": "Opioids slow motility; prevention begins with the first dose. Bulk agents without adequate fluid can worsen obstruction. Assess for impaction and obstruction before giving laxatives.",
+"n": "Opioid started = bowel regimen started.",
+"id": 100400
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section H. Lecture slide questions and priority-setting",
+"c": "",
+"q": "LECTURE QUESTION. A patient has had severe vomiting for 3 days and reports muscle cramps, dizziness, dry mucous membranes and decreased urine output. ABG: pH 7.49, PaCO₂ 46 mmHg, HCO₃⁻ 32 mEq/L. Which intervention is most urgent?",
+"o": [
+"Administer potassium replacement as prescribed",
+"Initiate IV fluid replacement to correct volume depletion",
+"Monitor for early signs of hypoxemia",
+"Encourage deep breathing to retain CO₂"
+],
+"a": [
+1
+],
+"r": "Vomiting causes loss of hydrochloric acid, which produces metabolic alkalosis (high pH, high HCO₃⁻) with partial respiratory compensation (PaCO₂ 46). Volume depletion drives the alkalosis (kidneys retain bicarbonate to preserve volume), so restoring volume with isotonic saline corrects it. Potassium replacement is needed but follows lab confirmation and is given after fluid and urine output are established. Deep breathing to retain CO₂ is wrong because breathing is already compensating. The red mark on the lecture photo agrees with this answer.",
+"n": "Treat the cause first. \"Volume first\" in dehydration.",
+"id": 100401
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section H. Lecture slide questions and priority-setting",
+"c": "",
+"q": "LECTURE QUESTION. A 62-year-old arrives with chest pressure radiating to the left arm, diaphoresis and nausea. ECG: ST elevation in II, III and aVF. BP 89/54, HR 118, RR 24, SpO₂ 91% on room air. Which action is the priority?",
+"o": [
+"Place the client on continuous telemetry",
+"Prepare for immediate PCI activation",
+"Administer sublingual nitroglycerin",
+"Obtain a STAT troponin level"
+],
+"a": [
+1
+],
+"r": "ST elevation in II, III and aVF is an inferior STEMI. Time is myocardium, so the priority is emergent reperfusion (activate the cath lab, primary PCI within 90 minutes of first medical contact). Troponin must not delay reperfusion. Nitroglycerin is contraindicated with hypotension and with inferior or right ventricular infarction (preload dependent). The client is already monitored by ECG. Give oxygen if SpO₂ is below 90% per protocol and aspirin if not given. The red mark on the lecture photo agrees with this answer.",
+"n": "Inferior STEMI + hypotension: no nitroglycerin, and think right ventricular involvement (right-sided ECG, cautious fluids).",
+"id": 100402
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section H. Lecture slide questions and priority-setting",
+"c": "",
+"q": "LECTURE QUESTION. A client is postoperative day 2 after bowel surgery with bloating, nausea and hypoactive bowel sounds. Which intervention is most appropriate?",
+"o": [
+"Advance diet to soft food to stimulate bowel motility",
+"Administer antibiotics to prevent infection",
+"Hold opioids and consider non-opioid pain management",
+"Encourage increased oral fluid intake"
+],
+"a": [
+2
+],
+"r": "Bloating, nausea and hypoactive bowel sounds suggest postoperative ileus. Opioids slow gut motility, so minimize them and use multimodal non-opioid analgesia (acetaminophen, NSAIDs if allowed, regional techniques). Feeding or drinking more with an ileus worsens vomiting; antibiotics do not treat ileus. Also encourage early ambulation, correct electrolytes (K+, Mg2+), and consider NG decompression if vomiting. The red mark on the lecture photo agrees with this answer.",
+"n": "Ileus: stop the slowing agents (opioids, anticholinergics), correct electrolytes, ambulate, and keep NPO or sips if vomiting.",
+"id": 100403
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section H. Lecture slide questions and priority-setting",
+"c": "",
+"q": "LECTURE QUESTION. A 28-year-old female presents with fever, chills, flank pain and urinary frequency. Urinalysis shows pyuria and bacteriuria. Which finding is most indicative of acute pyelonephritis?",
+"o": [
+"Costovertebral angle tenderness and fever",
+"Hematuria with no systemic symptoms",
+"Cloudy urine without pain",
+"Dysuria and mild suprapubic tenderness"
+],
+"a": [
+0
+],
+"r": "CVA tenderness with fever shows the infection has reached the kidney. Dysuria and suprapubic tenderness occur in cystitis; cloudy urine alone is nonspecific; hematuria without systemic signs suggests cystitis, stones or malignancy. The red mark on the lecture photo agrees with this answer.",
+"n": "Upper tract = fever + flank/CVA pain.",
+"id": 100404
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section H. Lecture slide questions and priority-setting",
+"c": "",
+"q": "LECTURE QUESTION. Four pediatric patients are on your unit. Patient A: 6-year-old, POD 1 after appendectomy, HR 130, BP low-normal, decreased urine output, alert. Patient B: 3-year-old with community-acquired pneumonia, SpO₂ 91% on room air, RR 28, HR 122, T 38.9 °C, mild tachypnea. Patient C: 8-year-old with an asthma exacerbation, SpO₂ 92% on room air, speaking in short phrases, HR 126, RR 32, mild accessory muscle use and audible wheezing, anxious but alert. Patient D: 10-year-old with a UTI, SpO₂ 98%, T 38.3 °C, HR 110, alert and playful. Whom do you see first?",
+"o": [
+"Patient A",
+"Patient B",
+"Patient C",
+"Patient D"
+],
+"a": [
+2
+],
+"r": "Airway and breathing come first (ABCs). Patient C has a respiratory emergency: short phrases, accessory muscle use, wheeze, hypoxemia and anxiety show impending respiratory failure. Give oxygen, a short-acting bronchodilator and call for help. Patient A may be early hypovolemia and is next, Patient B needs oxygen and review, and Patient D is stable. The exact vital signs on the slide are partly unreadable in the photo; the values here are reconstructed to match the slide's patient descriptions. The red mark on the lecture photo agrees with this answer.",
+"n": "ABC beats everything. Compare respiratory distress with hypoxemia against stable infection.",
+"id": 100405
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section H. Lecture slide questions and priority-setting",
+"c": "",
+"q": "HOW TO THINK ON THE EXAM (lecture slide). Which sequence of questions should you ask for every item?",
+"o": [
+"Which drug is most expensive?",
+"What is the priority cue? What is the worst-case scenario? Which intervention prevents deterioration fastest (oxygen, fluids, medication, assessment)? What is unexpected for this condition?",
+"Which answer is longest? Which is the most familiar?",
+"What is the date, who is the author, what is the page"
+],
+"a": [
+1
+],
+"r": "The slide teaches an application-level approach: identify the priority cue (vitals trends, lab abnormalities, new symptoms), imagine the worst case (respiratory failure, septic shock, ACS progression), choose the action that prevents deterioration fastest, and look for what is unexpected. Notify the provider when necessary.",
+"n": "Memorizing is not enough: \"Are you going to be safe?\"",
+"id": 100406
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section H. Lecture slide questions and priority-setting",
+"c": "",
+"q": "According to the lecture's TIPS slide, which skills does the exam test? Select all that apply.",
+"o": [
+"Priority assessments and recognizing acuity",
+"Who to see first and how to respond accurately",
+"Interpretation of cues (labs, vitals, symptoms)",
+"Worst-case complications",
+"Priority interventions with rationale, including when to escalate",
+"Memorizing drug brand names"
+],
+"a": [
+0,
+1,
+2,
+3,
+4
+],
+"r": "The slide stresses that the exam is application-level and clinical-judgment-based. When ordering interventions, think of the clinical priority and what cannot be considered last.",
+"n": "Rank by physiologic risk: airway, breathing, circulation, then perfusion, then everything else.",
+"id": 100407
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section H. Lecture slide questions and priority-setting",
+"c": "",
+"q": "According to the lecture, what is the format of the final exam?",
+"o": [
+"20 short-answer essay questions",
+"65 questions in 120 minutes, multiple choice (single answer and select all that apply), standalone and case-study questions, testing application, evaluation, critical thinking, clinical reasoning and clinical judgment",
+"An oral exam",
+"200 true/false questions"
+],
+"a": [
+1
+],
+"r": "The photographed slide listed the date as December 14th, 2026, duration 120 minutes, start time 14:00, location by announcement or email, 65 questions, and noted that select-all-that-apply questions have negative scoring with partial marks (the slide's wording is small; confirm exact scoring in your course announcement).",
+"n": "Select-all questions: only select what you are sure about.",
+"id": 100408
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section H. Lecture slide questions and priority-setting",
+"c": "",
+"q": "How would the NCSBN Clinical Judgment Model stages be ordered for any case in this lecture?",
+"o": [
+"Evaluate, prioritize, act, analyze",
+"Generate solutions, then recognize cues",
+"Take action, recognize cues, evaluate outcomes, prioritize hypotheses, analyze cues, generate solutions",
+"Recognize cues, analyze cues, prioritize hypotheses, generate solutions, take action, evaluate outcomes"
+],
+"a": [
+3
+],
+"r": "Lecture stages: Stage 1 recognize cues (subjective and objective), Stage 2 analyze cues (high priority, moderate priority, labs, imaging), Stage 3 prioritize hypotheses, Stage 4 generate solutions (outcomes, then orders), Stage 5 take action, Stage 6 evaluate outcomes (status and alternatives).",
+"n": "Cues, analysis, priorities, plan, action, evaluation.",
+"id": 100409
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section H. Lecture slide questions and priority-setting",
+"c": "",
+"q": "Which statement about normal urinary tract defenses and bacteriuria matches the lecture slide?",
+"o": [
+"Ureters do not move",
+"The bladder is normally colonized and must always be treated",
+"Urine is acidic and has no antibacterial effect",
+"The bladder and upper urinary tract are normally sterile because of protective mechanisms such as voiding, the antibacterial properties of urine and peristalsis of the ureters; asymptomatic bacteriuria means bacteria are present without signs of infection and treatment is generally not required"
+],
+"a": [
+3
+],
+"r": "Defenses: complete voiding flushes bacteria; urine has an acidic pH, high urea and antibacterial substances; ureteral peristalsis and the vesicoureteral junction prevent reflux; and the bladder mucosa resists adherence. When defenses fail (obstruction, catheter, reflux, diabetes) infection occurs.",
+"n": "Break defenses = infection. Preserve them: empty fully, hydrate, remove catheters.",
+"id": 100410
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section H. Lecture slide questions and priority-setting",
+"c": "",
+"q": "Which urine finding differentiates UTI from glomerulonephritis most reliably?",
+"o": [
+"Odour is the only difference",
+"Both show the same sediment",
+"Color is the only difference",
+"Presence of nitrites and WBC casts suggests infection; RBC casts and dysmorphic RBCs with proteinuria suggest glomerular disease"
+],
+"a": [
+3
+],
+"r": "Nitrite and leukocyte esterase with WBC casts point to infection. Glomerular bleeding gives RBC casts, dysmorphic RBCs, cola-coloured urine and protein.",
+"n": "Casts tell you where the problem is: WBC casts = tubulointerstitium, RBC casts = glomerulus.",
+"id": 100411
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section H. Lecture slide questions and priority-setting",
+"c": "",
+"q": "A client with pyelonephritis is prescribed a fluoroquinolone and is also taking an antacid with magnesium. Which instruction is correct?",
+"o": [
+"Antacids cannot be used",
+"Increase the antibiotic dose",
+"Take them together",
+"Separate the fluoroquinolone and the antacid by at least 2 hours before or 6 hours after"
+],
+"a": [
+3
+],
+"r": "Divalent cations (Ca, Mg, Fe, Zn, Al) chelate fluoroquinolones and reduce absorption, causing treatment failure.",
+"n": "Cipro + dairy, antacids, iron = separate.",
+"id": 100412
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section H. Lecture slide questions and priority-setting",
+"c": "",
+"q": "A client with a UTI is allergic to sulfa. Which drug should the nurse question?",
+"o": [
+"Fosfomycin",
+"TMP-SMX",
+"Ceftriaxone",
+"Nitrofurantoin"
+],
+"a": [
+1
+],
+"r": "TMP-SMX contains a sulfonamide (sulfamethoxazole). Choose an alternative. Nitrofurantoin and fosfomycin are not sulfonamides.",
+"n": "Sulfa allergy = no Bactrim.",
+"id": 100413
+},
+{
+"w": "Week 13: Elimination, Infection and Inflammation",
+"t": "Section H. Lecture slide questions and priority-setting",
+"c": "",
+"q": "The lecture treatment table lists three UTI categories. Which pairing is correct?",
+"o": [
+"Recurrent UTI: IV vancomycin",
+"Uncomplicated: short course (1 to 3 days) of TMP-SMX or nitrofurantoin; complicated: 7 to 14 days with a fluoroquinolone (ciprofloxacin, levofloxacin); recurrent: prophylactic low-dose TMP-SMX or nitrofurantoin",
+"Uncomplicated: 14 days of ciprofloxacin; complicated: single dose; recurrent: no treatment",
+"All UTIs: 1 dose of any antibiotic"
+],
+"a": [
+1
+],
+"r": "The table in the lecture photo reads: Uncomplicated UTI, 1 to 3 days, TMP-SMX or nitrofurantoin; Complicated UTI, 7 to 14 days, fluoroquinolones; Recurrent UTI, prophylactic antibiotics, low-dose TMP-SMX or nitrofurantoin. Current Canadian practice (nitrofurantoin 5 days, fosfomycin once, TMP-SMX 3 days, 7 days for most complicated infections) is shorter than the older upper end, so answer exam questions using your course material.",
+"n": "Short for simple, longer for complicated, low-dose prophylaxis for recurrent.",
+"id": 100414
 }
 ]
