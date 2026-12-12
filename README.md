@@ -33,5 +33,5 @@ service cloud.firestore {
 5. Project settings (gear) > Your apps > Web (</>) > register app > copy the config values into `assets/config.js`.
 6. Commit. Open the site > Account > Create account.
 
-## Week 13 (Elimination, Infection and Inflammation)
-- 115 questions are in `data/extra-questions.json` (ids 100300 to 100414) under "Week 13: Elimination, Infection and Inflammation".
+## All-weeks & Week 13 updates
+- `data/extra-questions.json` holds 1,201 extra questions (ids 100000 to 101406) across Weeks 1–13, including 331 questions under "Week 13: Elimination, Infection and Inflammation" (2,250 questions total with `data/questions.json`).
